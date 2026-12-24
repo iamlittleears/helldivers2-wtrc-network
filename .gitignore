@@ -1,0 +1,24 @@
+# Ignore local environments, workspace notes, copyrighted papers, and unpublished drafts
+.venv/
+.agents/
+.licenses/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Course materials, drafts, and compiled report documents
+AGENTS.md
+CW_Instruction_2026-27.pdf
+draft*
+literature_review.md
+report_notes.md
+report_sections_draft.md
+papers/
+report/
+
+# Unused supplementary raw files not read by the analysis pipeline
+data/raw/allplanet.json
+data/raw/event_types.json
+data/raw/myeffects.json
+data/raw/trackout.json

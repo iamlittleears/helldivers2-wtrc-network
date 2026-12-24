@@ -1,0 +1,7 @@
+threshold,faction,pct_total_narrative_events,own_event_mean,other_event_mean,peak_wtrc,peak_day
+k>3,Terminids,33.5,1.48,0.89,11.6,580
+k>3,Automatons,35.7,2.18,0.69,49.0,731
+k>3,Illuminate,30.8,1.85,0.59,36.0,598
+k>2,Terminids,33.5,1.63,0.87,12.6,580
+k>2,Automatons,35.7,1.6,0.64,22.4,731
+k>2,Illuminate,30.8,1.63,0.46,17.5,598

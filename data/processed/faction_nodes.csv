@@ -1,0 +1,279 @@
+planet_id,name,sector,pos_x,pos_y,in_current_api,faction_subnetwork,assignment_source,deg_current_api,deg_window_union,is_narrative_t12,mo_count_t12
+0,SUPER EARTH,Sol,0.0,0.0,True,Core/SuperEarth,galactic_center,0,0,1,5
+1,KLEN DAHTH II,Altus,0.05373042,0.10565466,True,Illuminate,sector_majority,0,0,0,0
+2,PATHFINDER V,Altus,0.04664221,0.16758725,True,Illuminate,sector_majority,0,0,0,0
+3,WIDOW'S HARBOR,Altus,0.12536779,0.11821219,True,Illuminate,historical_combat_owner,0,0,0,0
+4,NEW HAVEN,Altus,0.10280278,0.05765711,True,Illuminate,historical_combat_owner,0,0,0,0
+5,PILEN V,Altus,0.15988354,0.043583166,True,Illuminate,historical_combat_owner,0,0,0,0
+6,HYDROFALL PRIME,Barnard,0.13535836,-0.03378948,True,Core/Unassigned,unassigned_inner,0,0,0,0
+7,ZEA RUGOSIA,Ferris,0.36159223,-0.52270126,True,Illuminate,current_api_component,3,3,1,5
+8,DARROWSPORT,Barnard,0.09485684,-0.08101245,True,Core/Unassigned,unassigned_inner,0,0,0,0
+9,FORNSKOGUR II,Barnard,0.15801243,-0.09685686,True,Core/Unassigned,unassigned_inner,0,0,0,0
+10,MIDASBURG,Barnard,0.06770126,-0.1448935,True,Core/Unassigned,unassigned_inner,0,0,0,0
+11,CERBERUS IIIc,Cancri,0.001789452,-0.18935835,True,Illuminate,sector_majority,0,0,0,0
+12,PROSPERITY FALLS,Cancri,-0.001789474,-0.12535837,True,Illuminate,sector_majority,0,0,0,0
+13,OKUL VI,Gothmar,-0.06158319,-0.16488354,True,Illuminate,sector_majority,0,0,0,0
+14,MARTYR'S BAY,Cantolus,-0.099012464,-0.11185683,True,Illuminate,sector_majority,0,0,0,0
+15,FREEDOM PEAK,Cantolus,-0.17010404,-0.08865711,True,Illuminate,sector_majority,0,0,0,0
+16,FORT UNION,Orion,0.27240774,0.20429876,True,Terminids,current_api_component,3,3,0,0
+17,KELVINOR,Cantolus,-0.14765465,-0.030730395,True,Illuminate,sector_majority,0,0,0,0
+18,WRAITH,Idun,-0.15065464,0.015730456,True,Core/Unassigned,unassigned_inner,0,0,0,0
+19,IGLA,Kelvin,-0.1728935,0.06970126,True,Automatons,sector_majority,0,0,0,0
+20,NEW KIRUNA,Kelvin,-0.12621213,0.11136782,True,Automatons,sector_majority,0,0,0,0
+21,FORT JUSTICE,Kelvin,-0.07801243,0.10585686,True,Automatons,sector_majority,0,0,0,0
+22,ZEGEMA PARADISE,Kelvin,-0.039789412,0.14535835,True,Automatons,sector_majority,0,0,1,1
+23,PROVIDENCE,Iptus,0.030315775,0.2269306,True,Core/Unassigned,unassigned_inner,0,0,0,0
+24,PRIMORDIA,Iptus,0.09383544,0.25608748,True,Core/Unassigned,unassigned_inner,0,0,0,0
+25,SULFURA,Celeste,0.17009519,0.1877717,True,Terminids,current_api_component,2,2,0,0
+26,NUBLARIA I,Celeste,0.2117717,0.12409518,True,Terminids,current_api_component,3,3,0,0
+27,KRAKATWO,Celeste,0.2540875,0.05583542,True,Terminids,current_api_component,3,3,0,0
+28,VOLTERRA,Korpus,0.2939306,-0.033684243,True,Terminids,current_api_component,4,4,0,0
+29,CRUCIBLE,Korpus,0.22952318,-0.029197697,True,Terminids,current_api_component,2,2,0,0
+30,VEIL,Barnard,0.23037383,-0.0976583,True,Core/Unassigned,unassigned_inner,0,0,0,0
+31,MARRE IV,Barnard,0.2007717,-0.1490952,True,Core/Unassigned,unassigned_inner,0,0,0,0
+32,FORT SANCTUARY,Cancri,0.15409517,-0.210073,True,Illuminate,current_api_component,2,2,0,0
+33,SEYSHEL BEACH,Cancri,0.0977173,-0.22407754,True,Illuminate,current_api_component,4,4,0,0
+34,HELLMIRE,Mirin,0.5111386,0.3511805,True,Terminids,current_api_component,4,5,1,2
+35,EFFLUVIA,Cancri,-0.023138678,-0.24981944,True,Illuminate,current_api_component,3,3,0,0
+36,SOLGHAST,Gothmar,-0.09065833,-0.2413738,True,Illuminate,current_api_component,3,3,0,0
+37,DILUVIA,Gothmar,-0.1440952,-0.2027717,True,Illuminate,current_api_component,3,3,0,0
+38,VIRIDIA PRIME,Cantolus,-0.19187985,-0.14480585,True,Illuminate,current_api_component,3,3,0,0
+39,OBARI,Cantolus,-0.24438877,-0.10283538,True,Illuminate,current_api_component,2,2,0,0
+40,MYRADESH,Idun,-0.2415232,-0.033197638,True,Core/Unassigned,unassigned_inner,0,0,0,0
+41,ATRAMA,Idun,-0.25681943,0.030138722,True,Core/Unassigned,unassigned_inner,0,0,0,0
+42,EMERIA,Kelvin,-0.2473738,0.09965837,True,Automatons,current_api_component,2,2,1,1
+43,BARABOS,Marspira,-0.1857717,0.13809519,True,Automatons,current_api_component,2,2,1,1
+44,FENMIRE,Marspira,-0.16809516,0.19577172,True,Automatons,current_api_component,3,3,0,0
+45,MASTIA,Marspira,-0.13065825,0.30637383,True,Automatons,current_api_component,5,5,1,1
+46,SHALLUS,Talus,-0.061315693,0.2489306,True,Automatons,current_api_component,2,2,0,0
+47,KRAKABOS,Iptus,0.037842084,0.32250285,True,Core/Unassigned,unassigned_inner,0,0,0,0
+48,IRIDICA,Iptus,0.1129696,0.3345827,True,Core/Unassigned,unassigned_inner,0,0,0,0
+49,AZTERRA,Orion,0.2219546,0.2772582,True,Terminids,current_api_component,3,3,0,0
+50,AZUR SECUNDUS,Sten,0.87390286,0.35359928,True,Terminids,current_api_component,1,1,0,0
+51,IVIS,Celeste,0.287884,0.1099696,True,Terminids,sector_majority,0,0,0,0
+52,SLIF,Celeste,0.338688,0.05460588,True,Terminids,current_api_component,4,4,0,0
+53,CARAMOOR,Korpus,0.32650283,-0.12384212,True,Terminids,current_api_component,3,3,0,0
+54,KHARST,Gallux,0.26874065,-0.21253327,True,Illuminate,historical_combat_owner,0,0,0,0
+55,EUKORIA,Morgon,0.19353323,-0.28004193,True,Illuminate,current_api_component,3,3,0,0
+56,MYRIUM,Morgon,0.12696959,-0.30758274,True,Illuminate,current_api_component,4,4,1,1
+57,KERTH SECUNDUS,Rictus,0.04284205,-0.33550286,True,Illuminate,current_api_component,4,4,1,1
+58,PARSH,Rictus,-0.038842108,-0.32750285,True,Illuminate,current_api_component,4,5,0,0
+59,REAF,Saleria,-0.11379249,-0.3215678,True,Illuminate,current_api_component,4,4,0,0
+60,IRULTA,Saleria,-0.19953328,-0.2830419,True,Illuminate,current_api_component,3,3,0,0
+61,EMORATH,Meridian,-0.26690286,-0.23559926,True,Illuminate,current_api_component,4,4,0,0
+62,ILDUNA PRIME,Meridian,-0.28988406,-0.16096954,True,Illuminate,current_api_component,2,2,0,0
+63,MAW,Idun,-0.33550286,-0.05084203,True,Core/Unassigned,unassigned_inner,0,0,0,0
+64,MERIDIA,Umlaut,0.26588848,0.11910833,True,Terminids,historical_combat_owner,0,0,0,0
+65,BOREA,Sagan,-0.31756774,0.13179255,True,Automatons,current_api_component,4,4,0,0
+66,CURIA,Marspira,-0.24490279,0.21259932,True,Automatons,current_api_component,4,4,1,1
+67,TARSH,Marspira,-0.20995454,0.28325823,True,Automatons,current_api_component,3,3,1,1
+68,SHELT,Talus,-0.05373336,0.3648641,True,Automatons,current_api_component,3,3,0,0
+69,IMBER,Talus,-0.060664836,0.44539174,True,Automatons,current_api_component,3,3,0,0
+70,BLISTICA,Gellert,-0.1716316,0.8050751,True,Automatons,current_api_component,3,3,1,1
+71,RATCH,Iptus,0.0441322,0.42626023,True,Core/Unassigned,unassigned_inner,0,0,0,0
+72,JULHEIM,Nanos,-0.52319145,0.14335436,True,Automatons,current_api_component,4,4,0,0
+73,VALGAARD,Iptus,0.1661038,0.40307793,True,Core/Unassigned,unassigned_inner,0,0,0,0
+74,ARKTURUS,Arturion,0.2559713,0.5260108,True,Core/Unassigned,unassigned_inner,0,0,0,0
+75,ESKER,Falstaff,0.372748,0.5082812,True,Terminids,current_api_component,4,4,1,1
+76,TERREK,Orion,0.26528117,0.347748,True,Terminids,current_api_component,4,4,1,1
+77,CIRRUS,Orion,0.32492584,0.25839266,True,Terminids,current_api_component,5,5,0,0
+78,CRIMSICA,Draco,0.6113544,0.22880854,True,Terminids,current_api_component,4,4,1,4
+79,HEETH,Orion,0.39437926,0.27310377,True,Terminids,current_api_component,5,4,1,3
+80,VELD,Orion,0.43926024,0.0731322,True,Terminids,current_api_component,4,4,0,0
+81,ALTA V,Korpus,0.3660751,-0.04763163,True,Terminids,current_api_component,4,4,0,0
+82,URSICA XI,Borgus,0.5340751,-0.090368435,True,Terminids,current_api_component,4,4,1,1
+83,INARI,Korpus,0.44555652,-0.06207318,True,Terminids,current_api_component,4,4,0,0
+84,SKAASH,Ursa,0.41835436,-0.17080852,True,Terminids,current_api_component,3,3,0,0
+85,MORADESH,Celeste,0.33707795,0.1548962,True,Terminids,historical_combat_owner,0,0,0,0
+86,RASP,Gallux,0.39501083,-0.26197135,True,Illuminate,historical_combat_owner,0,0,0,0
+87,BASHYR,Gallux,0.32492584,-0.26339266,True,Illuminate,historical_combat_owner,0,0,0,0
+88,REGNUS,Morgon,0.24639264,-0.3159259,True,Illuminate,current_api_component,2,2,0,0
+89,MOG,Morgon,0.29074797,-0.35328123,True,Illuminate,current_api_component,3,3,1,1
+90,VALMOX,Rictus,0.18610376,-0.381078,True,Illuminate,current_api_component,4,4,1,2
+91,IRO,Rictus,0.15380847,-0.4373544,True,Illuminate,current_api_component,3,3,0,0
+92,GRAFMERE,Rictus,0.06113215,-0.40526026,True,Illuminate,current_api_component,3,4,0,0
+93,NEW STOCKHOLM,Hanzo,0.1470731,-0.5095566,True,Illuminate,current_api_component,4,5,1,2
+94,OASIS,Rictus,0.00063157,-0.4440751,True,Illuminate,current_api_component,4,4,1,3
+95,GENESIS PRIME,Rictus,-0.07607324,-0.44355652,True,Illuminate,current_api_component,4,4,1,1
+96,OUTPOST 32,Saleria,-0.13786763,-0.40105802,True,Illuminate,current_api_component,2,3,0,0
+97,CALYPSO,Saleria,-0.21110377,-0.42437923,True,Illuminate,historical_combat_owner,0,4,0,0
+98,ELYSIAN MEADOWS,Guang,-0.25539273,-0.3439258,True,Illuminate,current_api_component,3,5,0,0
+99,ALDERIDGE COVE,Guang,-0.15597135,-0.75601083,True,Illuminate,current_api_component,3,7,0,0
+100,TRANDOR,Sten,0.9189892,-0.1249713,True,Terminids,current_api_component,2,2,0,0
+101,EAST IRIDIUM TRADING BAY,Tarragon,-0.3422812,-0.302748,True,Illuminate,current_api_component,3,3,0,0
+102,LIBERTY RIDGE,Meridian,-0.4123793,-0.17510368,True,Illuminate,current_api_component,3,3,0,0
+103,BALDRICK PRIME,Meridian,-0.353078,-0.13310368,True,Illuminate,current_api_component,3,3,0,0
+104,THE WEIR,Theseus,-0.42307508,-0.029368328,True,Automatons,sector_majority,0,0,0,0
+105,KUPER,Theseus,-0.46455657,-0.09407307,True,Automatons,sector_majority,0,0,0,0
+106,OSLO STATION,Sagan,-0.4232602,0.05013234,True,Automatons,current_api_component,3,3,0,0
+107,POPLI IX,Xzar,-0.6355565,0.0490733,True,Automatons,current_api_component,5,5,0,0
+108,GUNVALD,Sagan,-0.349058,0.0568677,True,Automatons,current_api_component,2,2,0,0
+109,DOLPH,Nanos,-0.531078,0.05410378,True,Automatons,current_api_component,4,4,0,0
+110,BEKVAM III,Nanos,-0.48401085,0.21397132,True,Automatons,current_api_component,4,4,1,1
+111,DUMA TYR,Nanos,-0.40970957,0.15897132,True,Automatons,current_api_component,4,4,1,1
+112,VERNEN WELLS,Hydra,-0.26997122,0.3760109,True,Automatons,current_api_component,4,4,1,2
+113,AESIR PASS,Hydra,-0.34874794,0.28628126,True,Automatons,current_api_component,3,3,1,2
+114,AURORA BAY,Valdis,-0.44310373,0.599078,True,Automatons,current_api_component,3,4,1,1
+115,PENTA,Lacaille,-0.27880847,0.58735436,True,Automatons,historical_combat_owner,0,3,1,1
+116,GAELLIVARE,Talus,-0.16213205,0.4142603,True,Automatons,current_api_component,3,3,0,0
+117,VOG-SOJOTH,Tanis,-0.122073,0.5435566,True,Automatons,current_api_component,3,3,1,2
+118,KIRRIK,Arturion,0.12954043,0.52342516,True,Core/Unassigned,unassigned_inner,0,0,0,0
+119,MORTAX PRIME,Arturion,0.033894707,0.5456473,True,Core/Unassigned,unassigned_inner,0,0,0,0
+120,WILFORD STATION,Arturion,0.1969427,0.5865483,True,Core/Unassigned,unassigned_inner,0,0,0,0
+121,PIONEER II,Arturion,0.28023794,0.6415732,True,Core/Unassigned,unassigned_inner,0,0,0,0
+122,ERSON SANDS,Falstaff,0.46854144,0.5513042,True,Terminids,current_api_component,3,3,0,0
+123,SOCORRO III,Falstaff,0.3994094,0.6009798,True,Terminids,current_api_component,2,2,0,0
+124,BORE ROCK,Falstaff,0.3259798,0.4174094,True,Terminids,current_api_component,4,4,1,2
+125,FENRIR III,Umlaut,0.46994886,0.27418607,True,Terminids,current_api_component,3,4,1,1
+126,TURING,Umlaut,0.5348745,0.11823793,True,Terminids,current_api_component,4,4,1,5
+127,ANGEL'S VENTURE,Orion,0.4448446,0.1618837,True,Terminids,historical_combat_owner,0,0,0,0
+128,DARIUS II,Borgus,0.6416474,-0.034105327,True,Terminids,current_api_component,4,4,1,2
+129,ACAMAR IV,Jin Xi,0.6244252,0.10954041,True,Terminids,current_api_component,5,5,1,1
+130,ACHERNAR SECUNDUS,Borgus,0.6394251,-0.11354046,True,Terminids,current_api_component,4,4,1,5
+131,ACHIRD III,Borgus,0.5706473,-0.035894755,True,Terminids,current_api_component,3,3,1,1
+132,ACRAB XI,Ursa,0.4985732,-0.21423799,True,Terminids,current_api_component,4,4,0,0
+133,ACRUX IX,Ursa,0.5715483,-0.19894274,True,Terminids,current_api_component,4,4,0,0
+134,ACUBENS PRIME,Gallux,0.39494884,-0.34418607,True,Illuminate,historical_combat_owner,0,0,0,0
+135,ADHARA,Gallux,0.3655414,-0.40630427,True,Illuminate,current_api_component,3,3,1,1
+136,AFOYAY BAY,Gallux,0.30818605,-0.4349489,True,Illuminate,current_api_component,4,4,1,2
+137,AIN-5,Hanzo,0.21723792,-0.49157324,True,Illuminate,current_api_component,3,3,0,0
+138,ALAIRT III,Hanzo,0.11354035,-0.5914251,True,Illuminate,current_api_component,4,4,1,4
+139,ALAMAK VII,Hanzo,0.06359941,-0.5271288,True,Illuminate,current_api_component,3,4,1,2
+140,ALARAPH,Akira,-0.03489475,-0.54864734,True,Illuminate,current_api_component,4,6,1,2
+141,ALATHFAR XI,Akira,-0.12159955,-0.5161287,True,Illuminate,current_api_component,3,4,0,0
+142,ANDAR,Akira,-0.20094277,-0.4955483,True,Illuminate,current_api_component,2,4,1,1
+143,ASPEROTH PRIME,Akira,-0.23688374,-0.5768446,True,Illuminate,current_api_component,3,4,1,1
+144,BELLATRIX,Guang,-0.30640945,-0.4626785,True,Illuminate,current_api_component,2,4,0,0
+145,BOTEIN,Guang,-0.3871862,-0.43394879,True,Illuminate,current_api_component,3,5,0,0
+146,OSUPSAM,Tarragon,-0.47797978,-0.3174094,True,Illuminate,current_api_component,3,3,0,0
+147,BRINK-2,Tarragon,-0.4116785,-0.3474094,True,Illuminate,current_api_component,3,3,0,0
+148,BUNDA SECUNDUS,Tarragon,-0.5268447,-0.18688355,True,Illuminate,current_api_component,2,2,0,0
+149,CANOPUS,Tarragon,-0.47057328,-0.23023784,True,Illuminate,current_api_component,3,3,0,0
+150,CAPH,Theseus,-0.5226474,-0.035894625,True,Automatons,current_api_component,3,3,0,0
+151,CASTOR,Theseus,-0.56242514,-0.11354032,True,Automatons,current_api_component,2,2,0,0
+152,DURGEN,Severin,-0.9146473,-0.17310524,True,Automatons,current_api_component,2,2,0,0
+153,DRAUPNIR,Xzar,-0.745425,-0.1314594,True,Automatons,current_api_component,4,4,0,0
+154,MORT,Xzar,-0.6788745,0.117238,True,Automatons,current_api_component,4,4,0,0
+155,INGMAR,Xzar,-0.73154825,0.05294286,True,Automatons,current_api_component,4,4,0,0
+156,CHARBAL-VII,Andromeda,-0.6009798,0.2024094,True,Automatons,current_api_component,4,4,1,4
+157,CHARON PRIME,Andromeda,-0.575186,0.26594892,True,Automatons,current_api_component,4,4,1,1
+158,CHOEPESSA IV,Trigon,-0.7044093,0.25667855,True,Automatons,current_api_component,6,6,1,6
+159,CHOOHE,Lacaille,-0.3992379,0.5128745,True,Automatons,current_api_component,4,4,1,1
+160,CHORT BAY,Lacaille,-0.3412379,0.5515733,True,Automatons,current_api_component,5,6,0,0
+161,CLAORELL,Tanis,-0.04959929,0.5291288,True,Automatons,current_api_component,3,3,0,0
+162,CLASA,Tanis,-0.07354023,0.6374251,True,Automatons,current_api_component,5,5,1,2
+163,DEMIURG,Tanis,0.061421014,0.6512196,True,Automatons,current_api_component,1,1,0,0
+164,DENEB SECUNDUS,Arturion,0.09195879,0.7373349,True,Core/Unassigned,unassigned_inner,0,0,0,0
+165,ELECTRA BAY,Arturion,0.2163721,0.7093697,True,Core/Unassigned,unassigned_inner,0,0,0,0
+166,ENULIALE,L'estrade,0.47584745,0.6789487,True,Terminids,current_api_component,2,2,0,0
+167,EPSILON PHOENCIS VI,L'estrade,0.5693348,0.6043272,True,Terminids,current_api_component,2,2,0,0
+168,ERATA PRIME,Umlaut,0.4243272,0.34833485,True,Terminids,current_api_component,4,5,1,4
+169,ESTANU,Draco,0.5803697,0.29137206,True,Terminids,current_api_component,3,3,0,0
+170,FORI PRIME,Draco,0.6880386,0.30101782,True,Terminids,current_api_component,4,4,1,2
+171,GACRUX,Jin Xi,0.7302936,0.14800768,True,Terminids,current_api_component,4,4,1,3
+172,GAR HAREN,Jin Xi,0.7312195,-0.12242107,True,Terminids,current_api_component,4,4,1,1
+173,GATRIA,Jin Xi,0.8252936,-0.13200772,True,Terminids,current_api_component,5,5,1,1
+174,GEMMA,Ursa,0.5600685,-0.27437216,True,Terminids,current_api_component,3,3,0,0
+175,GRAND ERRANT,Farsight,0.6873349,-0.2439588,True,Terminids,current_api_component,5,5,1,1
+176,HADAR,Ferris,0.51897186,-0.3859795,True,Illuminate,historical_combat_owner,0,0,0,0
+177,HAKA,Leo,0.5813272,-0.45833483,True,Illuminate,sector_majority,0,0,0,0
+178,HALDUS,Ferris,0.45897943,-0.45897192,True,Illuminate,current_api_component,2,2,0,0
+179,HALIES PORT,Leo,0.4808474,-0.5826475,True,Illuminate,sector_majority,0,0,0,0
+180,HERTHON SECUNDUS,Ferris,0.27001774,-0.5880387,True,Illuminate,current_api_component,4,5,1,3
+181,HESOE PRIME,Rigel,0.3589587,-0.73933494,True,Illuminate,current_api_component,2,2,1,1
+182,HEZE BAY,Hanzo,0.04742095,-0.64221954,True,Illuminate,current_api_component,3,3,1,1
+183,HORT,Rigel,0.2510076,-0.69129366,True,Illuminate,current_api_component,4,4,1,1
+184,HYDROBIUS,Omega,-0.04842106,-0.70721954,True,Illuminate,current_api_component,5,5,1,1
+185,KARLIA,Omega,-0.1330078,-0.6602936,True,Illuminate,current_api_component,4,5,1,1
+186,KEID,Akira,-0.2649589,-0.6723349,True,Illuminate,current_api_component,3,4,1,1
+187,KHANDARK,Guang,-0.37284753,-0.5306474,True,Illuminate,current_api_component,4,5,0,0
+188,KLAKA 5,Alstrad,-0.5559487,-0.31584743,True,Illuminate,current_api_component,3,3,0,0
+189,KNETH PORT,Alstrad,-0.4953272,-0.4213348,True,Illuminate,current_api_component,4,4,0,0
+190,KRAZ,Alstrad,-0.6140685,-0.20337197,True,Illuminate,current_api_component,2,2,0,0
+191,KUMA,Hawking,0.03396134,0.9259823,True,Core/Unassigned,unassigned_inner,0,0,0,0
+192,LASTOFE,Theseus,-0.62221956,-0.042420916,True,Automatons,current_api_component,3,3,0,0
+193,LENG SECUNDUS,Quintus,-0.6862936,-0.25600755,True,Illuminate,current_api_component,3,3,0,0
+194,LESATH,Lacaille,-0.22899726,0.49906695,True,Automatons,current_api_component,5,6,0,0
+195,MAIA,Severin,-0.9272936,-0.04299212,True,Automatons,current_api_component,2,2,0,0
+196,MALEVELON CREEK,Severin,-0.8473348,-0.096041,True,Automatons,current_api_component,4,4,1,2
+197,MANTES,Xzar,-0.74603856,-0.03198197,True,Automatons,current_api_component,5,5,0,0
+198,MARFARK,Andromeda,-0.43697178,0.3259796,True,Automatons,current_api_component,4,4,1,7
+199,MARTALE,Andromeda,-0.5379487,0.3338475,True,Automatons,current_api_component,3,3,0,0
+200,MATAR BAY,Andromeda,-0.4909794,0.4139719,True,Automatons,current_api_component,4,4,0,0
+201,MEISSA,Ymir,-0.5683347,0.4903273,True,Automatons,current_api_component,3,3,1,2
+202,MEKBUDA,Valdis,-0.53437203,0.6510685,True,Automatons,current_api_component,3,3,0,0
+203,MENKENT,Hydra,-0.31501773,0.4560387,True,Automatons,current_api_component,4,4,1,2
+204,MERAK,Valdis,-0.35206652,0.64499736,True,Automatons,current_api_component,2,4,1,1
+205,MERGA IV,Valdis,-0.32600746,0.7472937,True,Automatons,current_api_component,3,3,0,0
+206,MINCHIR,Gellert,0.084947325,0.8337918,True,Automatons,sector_majority,0,0,0,0
+207,MINTORIA,Gellert,-0.06005267,0.84179187,True,Automatons,current_api_component,3,3,1,1
+208,MORDIA 9,Hawking,0.3105063,0.77156365,True,Core/Unassigned,unassigned_inner,0,0,0,0
+209,NABATEA SECUNDUS,L'estrade,0.7657729,0.5369948,True,Terminids,current_api_component,2,2,0,0
+210,NAVI VII,L'estrade,0.77812827,0.3443502,True,Terminids,current_api_component,1,1,0,0
+211,NIVEL 43,Mirin,0.4889177,0.43328553,True,Terminids,current_api_component,4,5,1,3
+212,OSHAUNE,Mirin,0.633865,0.3955063,True,Terminids,current_api_component,3,3,1,4
+213,OVERGOE PRIME,Sten,0.9115288,0.18509296,True,Terminids,current_api_component,3,3,0,0
+214,PANDION-XXIV,Jin Xi,0.7147919,0.06394728,True,Terminids,current_api_component,3,3,0,0
+215,PARTION,Sten,0.8417918,0.10094728,True,Terminids,current_api_component,4,4,1,1
+216,PEACOCK,Sten,0.93316215,0.004525,True,Terminids,current_api_component,4,4,0,0
+217,PHACT BAY,Jin Xi,0.7587918,-0.019947395,True,Terminids,current_api_component,5,5,0,0
+218,PHERKAD SECUNDUS,Farsight,0.8658252,-0.30003393,True,Terminids,current_api_component,3,3,1,2
+219,POLARIS PRIME,Farsight,0.7575288,-0.351093,True,Terminids,current_api_component,3,3,0,0
+220,POLLUX 31,Farsight,0.7659177,-0.48228556,True,Terminids,current_api_component,2,2,0,0
+221,PRASA,Farsight,0.66399485,-0.5727729,True,Terminids,current_api_component,1,1,0,0
+222,PROPUS,Leo,0.58777285,-0.676995,True,Illuminate,historical_combat_owner,0,0,0,0
+223,RAS ALGETHI,Leo,0.49028546,-0.71661645,True,Illuminate,historical_combat_owner,0,0,0,0
+224,RD-4,Rigel,0.29350623,-0.8715637,True,Illuminate,current_api_component,3,3,0,0
+225,ROGUE 5,Rigel,0.14809287,-0.91152894,True,Illuminate,current_api_component,2,2,0,0
+226,RIRGA BAY,Rigel,0.09694725,-0.7277918,True,Illuminate,current_api_component,3,3,1,3
+227,SEASSE,Omega,0.104947254,-0.82979184,True,Illuminate,current_api_component,3,3,1,2
+228,SENGE 23,Omega,-0.037947383,-0.8437918,True,Illuminate,current_api_component,3,3,1,4
+229,SETIA,Omega,-0.16047508,-0.85416216,True,Illuminate,current_api_component,4,4,0,0
+230,SHETE,Xi Tauri,-0.31250626,-0.83086497,True,Illuminate,current_api_component,4,5,0,0
+231,SIEMNOT,Xi Tauri,-0.44250628,-0.76256365,True,Illuminate,current_api_component,3,3,0,0
+232,SIRIUS,Xi Tauri,-0.5732856,-0.6689176,True,Illuminate,current_api_component,3,3,0,0
+233,SKAT BAY,Xi Tauri,-0.48777303,-0.5639948,True,Illuminate,current_api_component,3,4,0,0
+234,SPHERION,Quintus,-0.6169949,-0.5607729,True,Illuminate,current_api_component,3,3,0,0
+235,STOR THA PRIME,Quintus,-0.75561637,-0.5062855,True,Illuminate,current_api_component,3,3,0,0
+236,STOUT,Quintus,-0.6258253,-0.40203378,True,Illuminate,current_api_component,2,2,0,0
+237,TERMADON,Quintus,-0.8608651,-0.36050615,True,Illuminate,current_api_component,1,1,0,0
+238,TIBIT,Severin,-0.7807918,-0.3289472,True,Automatons,current_api_component,1,1,0,0
+239,TIEN KWAN,Theseus,-0.6268659,-0.12653387,True,Automatons,current_api_component,3,3,0,0
+240,TROOST,Trigon,-0.9021621,0.15547518,True,Automatons,current_api_component,2,2,0,0
+241,UBANEA,Severin,-0.8157918,-0.2170526,True,Automatons,current_api_component,3,3,0,0
+242,USTOTU,Trigon,-0.806865,0.20750636,True,Automatons,current_api_component,5,5,0,0
+243,VANDALON IV,Trigon,-0.840825,0.06103413,True,Automatons,current_api_component,5,5,0,0
+244,VARYLIA 5,Trigon,-0.74635,0.3441284,True,Automatons,current_api_component,5,5,1,4
+245,WASAT,Ymir,-0.6519177,0.45428553,True,Automatons,current_api_component,3,3,1,1
+246,VEGA BAY,Ymir,-0.7952854,0.4969178,True,Automatons,current_api_component,4,4,0,0
+247,WEZEN,Ymir,-0.8741281,0.3473503,True,Automatons,current_api_component,2,2,1,3
+248,VINDEMITARIX PRIME,Valdis,-0.56103384,0.77082515,True,Automatons,current_api_component,1,1,0,0
+249,X-45,Ymir,-0.6895062,0.5908651,True,Automatons,current_api_component,3,3,1,2
+250,YED PRIOR,Tanis,-0.13953374,0.7098659,True,Automatons,current_api_component,3,3,1,2
+251,ZEFIA,Tanis,-0.048947096,0.72179186,True,Automatons,current_api_component,3,3,1,1
+252,ZOSMA,Gellert,-0.35552636,0.8833641,True,Automatons,current_api_component,2,2,0,0
+253,ZZANIAH PRIME,Gellert,-0.19952635,0.9263641,True,Automatons,current_api_component,3,3,1,1
+254,SKITTER,Hawking,0.14810903,0.9233154,True,Core/Unassigned,unassigned_inner,0,0,0,0
+255,EUPHORIA III,Hawking,0.3191681,0.8730191,True,Core/Unassigned,unassigned_inner,0,0,0,0
+256,DIASPORA X,L'estrade,0.5267236,0.7475853,True,Terminids,current_api_component,2,2,0,0
+257,GEMSTONE BLUFFS,L'estrade,0.6665664,0.6070179,True,Terminids,current_api_component,3,3,0,0
+258,ZAGON PRIME,Mirin,0.55758536,0.4887236,True,Terminids,current_api_component,2,2,1,1
+259,OMICRON,L'estrade,0.6838866,0.48672357,True,Terminids,current_api_component,2,2,1,4
+260,CYBERSTAN,Valdis,-0.438396,0.6977152,True,Automatons,current_api_component,2,4,1,4
+261,Fury,Xzar,-0.729,0.172,True,Automatons,current_api_component,3,3,1,2
+262,K,Trigon,-0.657,0.33,True,Automatons,current_api_component,2,2,1,1
+266,Mox,Trigon,-0.766,0.41,True,Automatons,current_api_component,2,2,1,1
+267,Big Rock,Sten,0.944,0.099,True,Terminids,current_api_component,2,2,0,0
+268,Luxuriant,Jin Xi,0.874,-0.07,True,Terminids,current_api_component,2,2,1,1
+269,Brilliance,Orion,0.34,0.323,True,Terminids,current_api_component,3,3,1,2
+270,Fronteria,Umlaut,0.502,0.209,True,Terminids,current_api_component,4,3,1,2
+271,Zygos,Orion,0.388,0.211,True,Terminids,current_api_component,3,3,0,0
+272,Basquine VIII,Rigel,0.272,-0.775,True,Illuminate,current_api_component,2,0,1,1
+273,Sangis,Guang,-0.328,-0.381,True,Illuminate,current_api_component,3,4,1,1
+275,UVP Gamma - Void,Void,-0.349,-0.729,False,Illuminate,historical_combat_owner,0,0,0,0
+276,VOID SOURCE PLANET,Void,-0.323,-0.606,False,Illuminate,historical_combat_owner,0,0,1,1
+277,UVP Delta - Void,Void,-0.427,-0.571,False,Illuminate,historical_combat_owner,0,0,0,0
+278,UVP Alpha - Void,Void,-0.27,-0.778,False,Illuminate,historical_combat_owner,0,0,0,0
+279,UVP Beta - Void,Void,-0.468,-0.724,False,Illuminate,historical_combat_owner,0,0,0,0
+280,Senge 23 - Void,Void,-0.402,-0.793,False,Illuminate,historical_combat_owner,0,0,0,0
+281,Hydrobius - Void,Void,-0.409,-0.681,False,Illuminate,historical_combat_owner,0,0,0,0

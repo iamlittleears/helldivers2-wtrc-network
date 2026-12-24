@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "seed": 42,
+    "analysis_start_day": 496,
+    "analysis_end_day": 1037,
+    "n_days": 542,
+    "delta_days": 1,
+    "k_thresholds": [
+      3,
+      2
+    ],
+    "n_nulls": 200,
+    "n_unique_events": 138,
+    "n_faction_event_assignments": 182
+  },
+  "factions": {
+    "Terminids": {
+      "n_narrative_events": 61,
+      "pct_total_narrative_events": 33.5,
+      "n_own_event_days": 237,
+      "n_other_event_days": 276,
+      "thresholds": {
+        "k>3": {
+          "n_rich_nodes": 30,
+          "n_rich_edges": 42,
+          "null_grand_mean": 4487.16,
+          "own_event_mean": 1.4824,
+          "other_event_mean": 0.8919,
+          "peak_wtrc": 11.57,
+          "peak_day": 580
+        },
+        "k>2": {
+          "n_rich_nodes": 49,
+          "n_rich_edges": 83,
+          "null_grand_mean": 8087.56,
+          "own_event_mean": 1.6275,
+          "other_event_mean": 0.8725,
+          "peak_wtrc": 12.57,
+          "peak_day": 580
+        }
+      }
+    },
+    "Automatons": {
+      "n_narrative_events": 65,
+      "pct_total_narrative_events": 35.7,
+      "n_own_event_days": 274,
+      "n_other_event_days": 239,
+      "thresholds": {
+        "k>3": {
+          "n_rich_nodes": 31,
+          "n_rich_edges": 42,
+          "null_grand_mean": 3127.08,
+          "own_event_mean": 2.1838,
+          "other_event_mean": 0.6934,
+          "peak_wtrc": 48.99,
+          "peak_day": 731
+        },
+        "k>2": {
+          "n_rich_nodes": 57,
+          "n_rich_edges": 95,
+          "null_grand_mean": 7012.84,
+          "own_event_mean": 1.6017,
+          "other_event_mean": 0.6371,
+          "peak_wtrc": 22.37,
+          "peak_day": 731
+        }
+      }
+    },
+    "Illuminate": {
+      "n_narrative_events": 56,
+      "pct_total_narrative_events": 30.8,
+      "n_own_event_days": 276,
+      "n_other_event_days": 237,
+      "thresholds": {
+        "k>3": {
+          "n_rich_nodes": 34,
+          "n_rich_edges": 56,
+          "null_grand_mean": 1185.29,
+          "own_event_mean": 1.8541,
+          "other_event_mean": 0.5934,
+          "peak_wtrc": 35.98,
+          "peak_day": 598
+        },
+        "k>2": {
+          "n_rich_nodes": 63,
+          "n_rich_edges": 109,
+          "null_grand_mean": 2516.7,
+          "own_event_mean": 1.6325,
+          "other_event_mean": 0.4596,
+          "peak_wtrc": 17.54,
+          "peak_day": 598
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,244 @@
+code,order_class,in_analysis_window,start_eind,end_eind,start_day,end_day,duration_days,outcome,objective,target_tier,mo_faction,event_factions,n_targets,target_planet_ids,target_planet_names,text
+A1-2-1,Major Order,False,0,8,1,7,7,Won,Liberate,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A1-2-1 Operation Valiant Enclosure is issued | Objective: Liberate
+A1-2-2,Major Order,False,12,63,8,22,15,Lost,Defend,Unlinked,Automatons,Automatons,0,,,Major Order | A1-2-2 Defend 8 from Automatons is issued | Objective: Defend
+A1-2-3,Major Order,False,64,67,22,23,2,Won,Liberate,T1_direct,Terminids,Terminids,1,80,VELD,Major Order | A1-2-3 Liberate Veld is issued | Objective: Liberate
+A1-3-1,Major Order,False,68,115,23,29,7,Won,Control,T1_direct,Terminids,Terminids,2,79;127,HEETH;ANGEL'S VENTURE,Major Order | A1-3-1 Control Heeth and Angel's Venture is issued | Objective: Control
+A1-3-2,Major Order,False,117,129,29,30,2,Won,Liberate,T1_direct,Automatons,Automatons,1,239,TIEN KWAN,Major Order | A1-3-2 Liberate Tien Kwan is issued | Objective: Liberate
+A1-3-3,Major Order,False,146,187,34,37,4,Won,Liberate,Unlinked,Terminids,Terminids,0,,,Major Order | A1-3-3 TCS Activation is issued | Objective: Liberate
+A1-3-4,Major Order,False,212,231,41,44,4,Lost,Liberate,T1_direct,Terminids,Terminids,2,170;258,FORI PRIME;ZAGON PRIME,Major Order | A1-3-4 Liberate Zagon Prime and Fori Prime is issued | Objective: Liberate
+A1-3-5,Major Order,False,232,269,44,48,5,Won,Control,Unlinked,Terminids,Terminids,0,,,Major Order | A1-3-5 CBCT Protection is issued | Objective: Control
+A1-3-6,Major Order,False,271,299,48,51,4,Won,Liberate,Unlinked,Automatons,Automatons,0,,,Major Order | A1-3-6 Operation Swift Disassembly Phase One is issued | Objective: Liberate
+A1-3-7,Major Order,False,302,334,51,54,4,Lost,Liberate,T2_dispatch,Automatons,Automatons,1,238,TIBIT,Major Order | A1-3-7 Operation Swift Disassembly Phase Two is issued | Objective: Liberate
+A1-4-1,Major Order,False,335,337,54,54,1,Won,Liberate,T1_direct,Automatons,Automatons,1,196,MALEVELON CREEK,Major Order | A1-4-1 Liberate Malevelon Creek is issued | Objective: Liberate
+A1-4-2,Major Order,False,340,363,54,57,4,Won,Control,Unlinked,Automatons,Automatons,0,,,Major Order | A1-4-2 Operation Swift Disassembly Phase Three is issued | Objective: Control
+A1-4-3,Major Order,False,364,392,57,60,4,Won,Control,Unlinked,Automatons,Automatons,0,,,Major Order | A1-4-3 Operation Swift Disassembly Phase Four is issued | Objective: Control
+A1-4-4,Major Order,False,394,413,60,62,3,Won,Liberate,T1_direct,Terminids,Terminids,3,34;78;169,HELLMIRE;CRIMSICA;ESTANU,"Major Order | A1-4-4 Liberate Hellmire, Estanu and Crimsica is issued | Objective: Liberate"
+A1-4-5,Major Order,False,413,441,62,65,4,Lost,Defend,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A1-4-5 The Reclamation is issued | Objective: Defend
+A1-4-6,Major Order,False,442,475,65,69,5,Won,Control,T1_direct,Automatons,Automatons,1,203,MENKENT,Major Order | A1-4-6 Menkent Line is issued | Objective: Control
+A1-4-7,Major Order,False,476,492,69,70,2,Won,Control,T1_direct,Automatons,Automatons,1,198,MARFARK,Major Order | A1-4-7 Marfark defense is issued | Objective: Control
+A1-4-8,Major Order,False,496,500,71,71,1,Won,Eradicate,Unlinked,Terminids,Terminids,0,,,Major Order | A1-4-8 Gather E-710 from 2B Terminids is issued | Objective: Eradicate
+A1-4-9,Major Order,False,510,577,72,78,7,Won,Defend,Unlinked,Multi-Faction,Terminids;Automatons,0,,,Major Order | A1-4-9 Defense on Two Fronts Defend 10 is issued | Objective: Defend
+A1-4-10,Major Order,False,583,611,79,82,4,Lost,Liberate,T2_dispatch,Automatons,Automatons,2,115;159,PENTA;CHOOHE,Major Order | A1-4-10 Operation Legitimate Undertaking Phase One is issued | Objective: Liberate
+A1-4-11,Major Order,False,613,670,82,87,6,Won,Liberate,T2_dispatch,Terminids,Terminids,1,64,MERIDIA,Major Order | A1-4-11 Deactivate the TCS is issued | Objective: Liberate
+A1-5-1,Major Order,False,683,724,89,93,5,Lost,Liberate,T2_dispatch,Terminids,Terminids,1,64,MERIDIA,Major Order | A1-5-1 Supercolony Spore Outbreak is issued | Objective: Liberate
+A1-5-2,Major Order,False,725,779,93,98,6,Lost,Eradicate,Unlinked,Automatons,Automatons,0,,,Major Order | A1-5-2 Decommission Automatons for Anti-Tank Mines is issued | Objective: Eradicate
+A1-5-3,Major Order,False,782,810,98,101,4,Won,Control,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A1-5-3 SEAF Camps is issued | Objective: Control
+A1-5-4,Major Order,False,811,853,101,106,6,Lost,Eradicate,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A1-5-4 Kill 3.14 Billion Enemies is issued | Objective: Eradicate
+A1-5-5,Major Order,False,855,886,106,109,4,Won,Liberate,T1_direct,Automatons,Automatons,1,244,VARYLIA 5,Major Order | A1-5-5 Liberate Varylia 5 is issued | Objective: Liberate
+A1-5-6,Major Order,False,903,941,110,113,4,Won,Control,T2_dispatch,Terminids,Terminids,1,64,MERIDIA,Major Order | A1-5-6 Operation Enduring Peace Phase One is issued | Objective: Control
+A1-5-7,Major Order,False,943,978,113,116,4,Won,Liberate,T2_dispatch,Terminids,Terminids,1,64,MERIDIA,Major Order | A1-5-7 Operation Enduring Peace Phase Two is issued | Objective: Liberate
+A1-6-1,Major Order,False,987,1023,117,121,5,Won,Liberate,Unlinked,Terminids,Terminids,0,,,Major Order | A1-6-1 Supercolony Cleanup is issued | Objective: Liberate
+A1-6-2,Major Order,False,1024,1058,121,124,4,Won,Liberate,Unlinked,Automatons,Automatons,0,,,Major Order | A1-6-2 Database One Raid is issued | Objective: Liberate
+A1-6-3,Major Order,False,1063,1092,125,129,5,Lost,Liberate,T2_dispatch,Automatons,Automatons,2,112;198,VERNEN WELLS;MARFARK,Major Order | A1-6-3 Trolley Problem is issued | Objective: Liberate
+A1-6-4,Major Order,False,1093,1148,129,135,7,Won,Liberate,Unlinked,Terminids,Terminids,0,,,Major Order | A1-6-4 Hive Breaker is issued | Objective: Liberate
+A1-6-5,Major Order,False,1151,1204,135,140,6,Won,Control,Unlinked,Automatons,Automatons,0,,,Major Order | A1-6-5 Xzar Lockdown is issued | Objective: Control
+A1-6-6,Major Order,False,1206,1282,140,147,8,Won,Control,Unlinked,Terminids,Terminids,0,,,Major Order | A1-6-6 Jin Xi-Falstaff Liberation is issued | Objective: Control
+A1-7-1,Major Order,False,1283,1351,147,153,7,Won,Control,T1_direct,Automatons,Automatons,1,249,X-45,Major Order | A1-7-1 Hold X-45 for Space Station Blueprints is issued | Objective: Control
+A1-7-2,Major Order,False,1363,1368,154,154,1,Won,Eradicate,Unlinked,Terminids,Terminids,0,,,Major Order | A1-7-2 Kill 100m Terminids for Science is issued | Objective: Eradicate
+A1-7-3,Major Order,False,1377,1436,155,161,7,Won,Liberate,Unlinked,Automatons,Automatons,0,,,Major Order | A1-7-3 Sever the Andromeda Sector is issued | Objective: Liberate
+A1-7-4,Major Order,False,1448,1473,162,165,4,Won,Liberate,Unlinked,Automatons,Automatons,0,,,Major Order | A1-7-4 Severed Automaton Planet Liberation is issued | Objective: Liberate
+A1-7-5,Major Order,False,1484,1531,166,170,5,Won,Eradicate,Unlinked,Terminids,Terminids,0,,,Major Order | A1-7-5 Kill 1B Terminids for Science is issued | Objective: Eradicate
+A1-7-6,Major Order,False,1541,1603,171,177,7,Lost,Liberate,Unlinked,Automatons,Automatons,0,,,Major Order | A1-7-6 Destroy Orbital Cannons is issued | Objective: Liberate
+A1-8-1,Major Order,False,1604,1641,177,181,5,Lost,Eradicate,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A1-8-1 Mine Efficacy Review is issued | Objective: Eradicate
+A1-8-2,Major Order,False,1642,1675,181,185,5,Won,Eradicate/Liberate,T1_direct,Terminids,Terminids,1,123,SOCORRO III,Major Order | A1-8-2 Eradicate Terminids on Socorro III is issued | Objective: Eradicate/Liberate
+A1-8-3,Major Order,False,1684,1753,185,189,5,Won,Defend/Liberate,T2_dispatch,Automatons,Automatons,2,240;243,TROOST;VANDALON IV,Major Order | A1-8-3 Simultaneous Attack and Defense is issued | Objective: Defend/Liberate
+A1-8-4,Major Order,False,1775,1781,191,191,1,Won,Samples,Unlinked,Terminids,Terminids,0,,,Major Order | A1-8-4 Gloom Gathering is issued | Objective: Samples
+A1-8-5,Major Order,False,1791,1838,192,195,4,Won,Defend/Liberate,T1_direct,Automatons,Automatons,1,0,SUPER EARTH,Major Order | A1-8-5 Push Automatons Away From Super Earth is issued | Objective: Defend/Liberate
+A1-8-6,Major Order,False,1845,1926,196,202,7,Won,Hold/Eradicate,Unlinked,Terminids,Terminids,0,,,Major Order | A1-8-6 Colossus Shadow is issued | Objective: Hold/Eradicate
+A1-8-7,Major Order,False,1945,2013,203,208,6,Lost,Eradicate/Liberate,T2_dispatch,Automatons,Automatons,1,112,VERNEN WELLS,Major Order | A1-8-7 Acquire Materials for Orbital Napalm Barrages is issued | Objective: Eradicate/Liberate
+A1-9-1,Major Order,False,2020,2074,208,212,5,Won,Defend/Hold,Unlinked,Terminids,Terminids,0,,,Major Order | A1-9-1 Jin Xi Bulwark is issued | Objective: Defend/Hold
+A1-9-2,Major Order,False,2077,2153,212,218,7,Won,Defend/Hold,T2_dispatch,Automatons,Automatons,1,69,IMBER,Major Order | A1-9-2 Titanium Bastion is issued | Objective: Defend/Hold
+A1-9-3,Major Order,False,2168,2211,219,222,4,Lost,Eradicate,Unlinked,Multi-Faction,Terminids;Automatons,0,,,Major Order | A1-9-3 Blazing Purge is issued | Objective: Eradicate
+A1-9-4,Major Order,False,2223,2313,223,230,8,Lost,Conquest,Unlinked,Multi-Faction,Terminids;Automatons,0,,,Major Order | A1-9-4 Freedom's Audit is issued | Objective: Conquest
+A1-9-5,Major Order,False,2314,2350,230,233,4,Won,Liberate,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A1-9-5 DSS Construction Site is issued | Objective: Liberate
+A1-9-6,Major Order,False,2361,2424,234,240,7,Won,Control,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A1-9-6 Warp Drives is issued | Objective: Control
+A1-10-1,Major Order,False,2427,2466,240,243,4,Won,Liberate,T1_direct,Automatons,Automatons,1,161,CLAORELL,Major Order | A1-10-1 Claorell Forge Construction is issued | Objective: Liberate
+A1-10-2,Major Order,False,2474,2508,244,247,4,Won,Control/Defend,T1_direct,Automatons,Automatons,1,161,CLAORELL,Major Order | A1-10-2 Claorell Lockdown is issued | Objective: Control/Defend
+A1-10-3,Major Order,False,2511,2597,247,254,8,Won,Control,T2_dispatch,Terminids,Terminids,1,129,ACAMAR IV,Major Order | A1-10-3 Terminid Preserve is issued | Objective: Control
+A1-10-4,Major Order,False,2602,2642,254,257,4,Won,Defend,Unlinked,Automatons,Automatons,0,,,Major Order | A1-10-4 Stop The Jet Brigade is issued | Objective: Defend
+A1-10-5,Major Order,False,2662,2688,259,261,3,Won,Defend/Liberate,T2_dispatch,Multi-Faction,Terminids;Automatons,2,129;194,ACAMAR IV;LESATH,Major Order | A1-10-5 DSS Protection is issued | Objective: Defend/Liberate
+A1-10-6,Major Order,False,2693,2705,261,262,2,Won,Control,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A1-10-6 Liberty Day 2024 is issued | Objective: Control
+A1-10-7,Major Order,False,2726,2797,264,270,7,Lost,Liberate/Control/Defend,Unlinked,Multi-Faction,Terminids;Automatons,0,,,Major Order | A1-10-7 High Priority Objectives is issued | Objective: Liberate/Control/Defend
+A1-11-1,Major Order,False,2810,2883,271,277,7,Won,Defend/Control,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A1-11-1 DSS Staffing is issued | Objective: Defend/Control
+A1-11-2,Major Order,False,2897,2972,278,283,6,Won,Control/Eradicate,T2_dispatch,Automatons,Automatons,2,67;112,TARSH;VERNEN WELLS,Major Order | A1-11-2 DSS Fueling is issued | Objective: Control/Eradicate
+A1-11-3,Major Order,False,3002,3078,285,291,7,Won,Conquest,Unlinked,Automatons,Automatons,0,,,Major Order | A1-11-3 DSS Conquest is issued | Objective: Conquest
+A1-11-4,Major Order,False,3093,3137,292,295,4,Won,Eradicate,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A1-11-4 MG Testing is issued | Objective: Eradicate
+A1-11-5,Major Order,False,3145,3198,296,301,6,Lost,Liberate/Eradicate,T2_dispatch,Automatons,Automatons,1,159,CHOOHE,Major Order | A1-11-5 Jet Brigade Staging Ground is issued | Objective: Liberate/Eradicate
+A1-12-1,Major Order,False,3210,3262,302,307,6,Lost,Liberate,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A1-12-1 Gas Mine Production is issued | Objective: Liberate
+A1-12-2,Major Order,False,3276,3294,308,309,2,Won,Defend,T2_dispatch,Terminids,Terminids,1,130,ACHERNAR SECUNDUS,Major Order | A1-12-2 Factory Hub Defense is issued | Objective: Defend
+A1-12-3,Major Order,False,3296,3305,309,312,4,Won,Defend,T1_direct,Illuminate,Illuminate,1,97,CALYPSO,Major Order | A1-12-3 Defend Calypso from the Illuminate is issued | Objective: Defend
+A1-12-4,Major Order,False,3313,3361,313,317,5,Won,Defend,T2_dispatch,Illuminate,Illuminate,2,89;95,MOG;GENESIS PRIME,Major Order | A1-12-4 Repel Illuminate Incursions is issued | Objective: Defend
+A1-12-5,Major Order,False,3364,3396,318,321,4,Won,Control,T1_direct,Terminids,Terminids,1,125,FENRIR III,Major Order | A1-12-5 Secure Fenrir III is issued | Objective: Control
+A1-12-6,Major Order,False,3399,3434,321,324,4,Won,Control,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A1-12-6 Festival of Reckoning 2024 is issued | Objective: Control
+A1-12-7,Major Order,False,3436,3483,324,329,6,Won,Eradicate/Defend,Unlinked,Illuminate,Illuminate,0,,,Major Order | A1-12-7 Illuminate Eradication and Deterrence is issued | Objective: Eradicate/Defend
+A2-1-1,Major Order,False,3496,3555,330,336,7,Won,Control,T2_dispatch,Automatons,Automatons,1,45,MASTIA,Major Order | A2-1-1 CCSS Construction is issued | Objective: Control
+A2-1-2,Major Order,False,3585,3655,338,344,7,Won,Defend/Control,T2_dispatch,Terminids,Terminids,1,126,TURING,Major Order | A2-1-2 Defend 5 And Hold Two Planets is issued | Objective: Defend/Control
+A2-1-3,Major Order,False,3660,3742,344,350,7,Lost,Defend,Unlinked,Illuminate,Illuminate,0,,,Major Order | A2-1-3 Repel 14 Illuminate Invasions is issued | Objective: Defend
+A2-1-4,Major Order,False,3769,3833,352,357,6,Won,Samples/Control,Unlinked,Terminids,Terminids,0,,,Major Order | A2-1-4 Gloom Sample Gathering is issued | Objective: Samples/Control
+A2-1-5,Major Order,False,3849,3889,358,360,3,Won,Liberate,T2_dispatch,Automatons,Automatons,2,159;160,CHOOHE;CHORT BAY,Major Order | A2-1-5 Jet Brigade Factories is issued | Objective: Liberate
+A2-2-1,Major Order,False,3918,3974,362,366,5,Won,Control,T1_direct,Automatons,Automatons,1,160,CHORT BAY,Major Order | A2-2-1 Defend Chort Bay is issued | Objective: Control
+A2-2-2,Major Order,False,3988,4089,367,372,6,Lost,Defend,T2_dispatch,Terminids,Terminids,2,64;127,MERIDIA;ANGEL'S VENTURE,Major Order | A2-2-2 Repel 11 Invasions is issued | Objective: Defend
+A2-2-3,Major Order,False,4133,4186,374,377,4,Won,Control,T2_dispatch,Terminids,Terminids,1,125,FENRIR III,Major Order | A2-2-3 Repel Predator Strain is issued | Objective: Control
+A2-2-4,Major Order,False,4190,4298,377,382,6,Won,Liberate/Sample/Eradicate,T1_direct,Terminids,Terminids,1,170,FORI PRIME,Major Order | A2-2-4 Fori Prime Gloom Research Expedition is issued | Objective: Liberate/Sample/Eradicate
+A2-2-5,Major Order,False,4342,4423,384,389,6,Won,Control,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A2-2-5 Trolley Problem 2.0 is issued | Objective: Control
+A2-3-1,Major Order,False,4427,4491,389,393,5,Won,Control/Defend,T1_direct,Automatons,Automatons,1,161,CLAORELL,Major Order | A2-3-1 Repel Illuminate or Defend Claorell is issued | Objective: Control/Defend
+A2-3-2,Major Order,False,4508,4605,394,400,7,Lost,Eradicate,Unlinked,Illuminate,Illuminate,0,,,Major Order | A2-3-2 Blockade the Singularity is issued | Objective: Eradicate
+A2-3-3,Major Order,False,4624,4691,401,405,5,Won,Control,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A2-3-3 Penrose Energy Station Siphon is issued | Objective: Control
+A2-3-4,Major Order,False,4698,4804,405,410,6,Lost,Defend/Eradicate,Unlinked,Automatons,Automatons,0,,,Major Order | A2-3-4 Fuel Penrose Energy Siphon or Stop Incineration Corps is issued | Objective: Defend/Eradicate
+A2-3-5,Major Order,False,4824,4867,411,413,3,Won,Liberate,T2_dispatch,Terminids,Terminids,1,51,IVIS,Major Order | A2-3-5 Fuel Penrose Energy Siphon And Liberate Two Worlds is issued | Objective: Liberate
+A2-3-6,Major Order,False,4882,4926,414,416,3,Won,Defend,T2_dispatch,Illuminate,Illuminate,1,0,SUPER EARTH,Major Order | A2-3-6 Repel 6 Illuminate Invasions is issued | Objective: Defend
+A2-3-7,Major Order,False,4947,5115,417,423,7,Won,Control,T1_direct,Automatons,Automatons,1,196,MALEVELON CREEK,Major Order | A2-3-7 Hold Malevelon Creek 2025 is issued | Objective: Control
+A2-4-1,Major Order,False,5152,5214,425,428,4,Won,Liberate,T2_dispatch,Automatons,Automatons,1,161,CLAORELL,Major Order | A2-4-1 DSS Passive Upgrade Choices is issued | Objective: Liberate
+A2-4-2,Major Order,False,5223,5301,429,433,5,Won,Liberate,T1_direct,Terminids,Terminids,1,211,NIVEL 43,Major Order | A2-4-2 Nivel 43 Gloom Research Expedition is issued | Objective: Liberate
+A2-4-3,Major Order,False,5315,5425,434,438,5,Won,Defend,Unlinked,Terminids,Terminids,0,,,Major Order | A2-4-3 Gloom Surge Defend 9 is issued | Objective: Defend
+A2-4-4,Major Order,False,5423,5509,438,442,5,Won,Defend/Eradicate,Unlinked,Illuminate,Illuminate,0,,,Major Order | A2-4-4 Repel 5 and Kill Voteless is issued | Objective: Defend/Eradicate
+A2-4-5,Major Order,False,5521,5605,443,447,5,Lost,Operation/Liberate,T1_direct,Terminids,Terminids,1,126,TURING,Major Order | A2-4-5 Complete 625k Operations and Liberate Turing is issued | Objective: Operation/Liberate
+A2-4-6,Major Order,False,5608,5694,447,453,7,Lost,Control,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A2-4-6 Liberate Key Strategic Worlds is issued | Objective: Control
+A2-5-1,Major Order,False,5702,5818,453,460,8,Lost,Conquest,Unlinked,Multi-Faction,Terminids;Automatons,0,,,Major Order | A2-5-1 Assault Division Conquest is issued | Objective: Conquest
+A2-5-2,Major Order,False,5833,5877,461,467,7,Won,Control,Unlinked,Illuminate,Illuminate,0,,,Major Order | A2-5-2 Weaken The Great Host By Any Means Necessary is issued | Objective: Control
+A2-5-3,Major Order,False,5882,5903,468,470,3,Won,Eradicate,T2_dispatch,Illuminate,Illuminate,1,0,SUPER EARTH,Major Order | A2-5-3 Eradicate Illuminate In The Intital Wave is issued | Objective: Eradicate
+A2-5-4,Major Order,False,5906,5934,471,475,5,Lost,Extraction,T2_dispatch,Illuminate,Illuminate,1,0,SUPER EARTH,Major Order | A2-5-4 Extract From Illuminate Missions is issued | Objective: Extraction
+A2-5-5,Major Order,False,5930,5948,474,476,3,Won,Eradicate,Unlinked,Automatons,Automatons,0,,,Major Order | A2-5-5 Kill Automatons For DSS Repairs is issued | Objective: Eradicate
+A2-5-6,Major Order,False,5936,5968,475,478,4,Won,Control,T1_direct,Illuminate,Illuminate,1,0,SUPER EARTH,Major Order | A2-5-6 The Battle For Super Earth Final Phase is issued | Objective: Control
+A2-5-7,Minor Order,False,5958,5963,477,477,1,Won,Defend,T1_direct,Terminids,Terminids,1,16,FORT UNION,Minor Order | A2-5-7 Defend Fort Union Satellites is issued | Objective: Defend
+A2-6-1,Major Order,False,5998,6019,482,484,3,Won,Defend,Unlinked,Automatons,Automatons,0,,,Major Order | A2-6-1 Defend Against 5 Automaton Attacks is issued | Objective: Defend
+A2-6-2,Major Order,False,6031,6060,485,488,4,Lost,Liberate,Unlinked,Illuminate,Illuminate,0,,,Major Order | A2-6-2 Liberate 4 Illuminate Holdouts is issued | Objective: Liberate
+A2-6-3,Major Order,False,6070,6157,489,496,8,Won,Control,T2_dispatch,Multi-Faction,Terminids;Illuminate,1,0,SUPER EARTH,Major Order | A2-6-3 Defend The Korpus Sector is issued | Objective: Control
+A2-6-4,Major Order,True,6162,6205,496,501,6,Lost,Liberate,T2_dispatch,Illuminate,Illuminate,1,0,SUPER EARTH,Major Order | A2-6-4 Liberate Two Illuminate Worlds is issued | Objective: Liberate
+A2-6-5,Major Order,True,6207,6253,501,505,5,Won,Eradicate,T2_dispatch,Illuminate,Illuminate,1,0,SUPER EARTH,Major Order | A2-6-5 Kill 290m Illuminate and Kill 2.9b Terminids is issued | Objective: Eradicate
+A2-6-6,Major Order,True,6250,6300,505,509,5,Won,Defend,Unlinked,Automatons,Automatons,0,,,Major Order | A2-6-6 Repel 4 Automaton Attacks is issued | Objective: Defend
+A2-7-1,Major Order,True,6330,6357,512,516,5,Won,Liberate/Sample,T1_direct,Automatons,Automatons,1,22,ZEGEMA PARADISE,Major Order | A2-7-1 Zegema Paradise Training Facility is issued | Objective: Liberate/Sample
+A2-7-2,Major Order,True,6370,6439,517,523,7,Won,Control/Operations,Unlinked,Illuminate,Illuminate,0,,,Major Order | A2-7-2 Rebuild Remembrance is issued | Objective: Control/Operations
+A2-7-3,Major Order,True,6451,6516,524,531,8,Lost,Control,T2_dispatch,Automatons,Automatons,1,0,SUPER EARTH,Major Order | A2-7-3 Repel Mass Automaton Attack is issued | Objective: Control
+A2-7-4,Minor Order,True,6462,6475,524,525,2,Lost,Control,T1_direct,Illuminate,Illuminate,1,94,OASIS,Minor Order | A2-7-4 Defend Oasis is issued | Objective: Control
+A2-7-5,Major Order,True,6520,6602,531,538,8,Won,Eradicate,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A2-7-5 Kill Enemies for Propaganda is issued | Objective: Eradicate
+A2-7-6,Minor Order,True,6555,6569,534,535,2,Won,Eradicate,T1_direct,Terminids,Terminids,1,170,FORI PRIME,Minor Order | A2-7-6 Kill Sporeburst Warriors On Fori Prime is issued | Objective: Eradicate
+A2-7-7,Major Order,True,6616,6681,539,545,7,Won,Samples/Control,T2_dispatch,Terminids,Terminids,3,126;130;170,TURING;ACHERNAR SECUNDUS;FORI PRIME,Major Order | A2-7-7 Collect Gloom Samples/Hold Key Positions is issued | Objective: Samples/Control
+A2-8-1,Major Order,True,6684,6736,545,551,7,Won,Liberate/Eradicate,Unlinked,Automatons,Automatons,0,,,Major Order | A2-8-1 Liberate Nanos Sector and Kill 2.5m Troopers is issued | Objective: Liberate/Eradicate
+A2-8-2,Minor Order,True,6698,6713,547,549,3,Lost,Liberate,T1_direct,Automatons,Automatons,1,156,CHARBAL-VII,Minor Order | A2-8-2 Charbal-VII Database is issued | Objective: Liberate
+A2-8-3,Major Order,True,6743,6808,552,558,7,Won,Liberate/Eradicate/Samples,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A2-8-3 Tyranny Park 2 Construction is issued | Objective: Liberate/Eradicate/Samples
+A2-8-4,Minor Order,True,6754,6776,553,555,3,Won,Liberate,T1_direct,Terminids,Terminids,1,78,CRIMSICA,Minor Order | A2-8-4 Crimsica E-710 Farm Construction is issued | Objective: Liberate
+A2-8-5,Minor Order,True,6778,6792,555,556,2,Won,Eradicate,Unlinked,Terminids,Terminids,0,,,Minor Order | A2-8-5 Tyranny Park Expansion is issued | Objective: Eradicate
+A2-8-6,Major Order,True,6819,7074,559,571,13,Won,Eradicate,T2_dispatch,Terminids,Terminids,4,125;126;130;168,FENRIR III;TURING;ACHERNAR SECUNDUS;ERATA PRIME,Major Order | A2-8-6 Kill 6 Billion Terminids is issued | Objective: Eradicate
+A2-8-7,Major Order,True,6837,7049,561,569,9,Won,Eradicate,Unlinked,Automatons,Automatons,0,,,Major Order | A2-8-7 Kill 1.5 Billion Automatons is issued | Objective: Eradicate
+A2-8-8,Major Order,True,6858,7018,562,568,7,Won,Eradicate,Unlinked,Illuminate,Illuminate,0,,,Major Order | A2-8-8 Kill 1 Billion Illuminate is issued | Objective: Eradicate
+A2-8-9,Major Order,True,7077,7101,571,573,3,Won,Control,Unlinked,Terminids,Terminids,0,,,Major Order | A2-8-9 Operation Righteous Reclamation Phase One is issued | Objective: Control
+A2-9-1,Major Order,True,7102,7236,573,580,8,Lost,Control/Samples,T2_dispatch,Terminids,Terminids,2,34;212,HELLMIRE;OSHAUNE,Major Order | A2-9-1 Operation Righteous Reclamation Phase Two is issued | Objective: Control/Samples
+A2-9-2,Major Order,True,7241,7299,580,585,6,Won,Defend,Unlinked,Terminids,Terminids,0,,,Major Order | A2-9-2 Defend Against 7 Terminid Attacks is issued | Objective: Defend
+A2-9-3,Minor Order,True,7259,7277,581,583,3,Won,Liberate,T1_direct,Terminids,Terminids,1,171,GACRUX,Minor Order | A2-9-3 Liberate Gacrux is issued | Objective: Liberate
+A2-9-4,Major Order,True,7316,7397,587,594,8,Won,Liberate/Control,T2_dispatch,Automatons,Automatons,1,207,MINTORIA,Major Order | A2-9-4 Automaton Mining Liberation is issued | Objective: Liberate/Control
+A2-9-5,Minor Order,True,7341,7376,588,591,4,Lost,Liberate,T1_direct,Automatons,Automatons,2,158;244,CHOEPESSA IV;VARYLIA 5,Minor Order | A2-9-5 Liberate Varylia 5 or Choepessa IV is issued | Objective: Liberate
+A2-9-6,Major Order,True,7399,7476,594,601,8,Won,Control,T1_direct,Illuminate,Illuminate,1,185,KARLIA,Major Order | A2-9-6 Secure Karlia And Surrounding Systems is issued | Objective: Control
+A2-9-7,Minor Order,True,7433,7447,597,599,3,Lost,Liberate,T1_direct,Multi-Faction,Automatons;Illuminate,2,94;244,OASIS;VARYLIA 5,Minor Order | A2-9-7 Liberate Varylia 5 or Oasis is issued | Objective: Liberate
+A2-10-1,Major Order,True,7487,7520,602,606,5,Won,Liberate,T2_dispatch,Automatons,Automatons,2,113;203,AESIR PASS;MENKENT,Major Order | A2-10-1 Acquire Critical Automaton Intel is issued | Objective: Liberate
+A2-10-2,Major Order,True,7538,7615,608,615,8,Won,Liberate/Control,T2_dispatch,Illuminate,Illuminate,3,7;138;180,ZEA RUGOSIA;ALAIRT III;HERTHON SECUNDUS,Major Order | A2-10-2 Secure Ancient Illuminate Structures is issued | Objective: Liberate/Control
+A2-10-3,Major Order,True,7619,7696,615,621,7,Won,Control,T2_dispatch,Automatons,Automatons,1,0,SUPER EARTH,Major Order | A2-10-3 Liberty Day Preparations is issued | Objective: Control
+A2-10-4,Major Order,True,7711,7766,622,626,5,Won,Liberate/Control,T1_direct,Terminids,Terminids,1,34,HELLMIRE,Major Order | A2-10-4 Secure Ground Around Hellmire is issued | Objective: Liberate/Control
+A2-10-5,Major Order,True,7772,7780,626,627,2,Won,Eradicate,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A2-10-5 Liberty Day 2025 is issued | Objective: Eradicate
+A2-10-6,Major Order,True,7800,7882,629,635,7,Won,Liberate,T1_direct,Terminids,Terminids,1,212,OSHAUNE,Major Order | A2-10-6 Liberate Hive World Oshaune is issued | Objective: Liberate
+A2-11-1,Minor Order,True,7837,7848,632,633,2,Won,Eradicate,T2_dispatch,Terminids,Terminids,1,212,OSHAUNE,Minor Order | A2-11-1 Kill 50000 Hive Lords is issued | Objective: Eradicate
+A2-11-2,Major Order,True,7916,7995,638,645,8,Won,Control,T1_direct,Illuminate,Illuminate,2,142;143,ANDAR;ASPEROTH PRIME,Major Order | A2-11-2 Hold Andar and Asperoth Prime is issued | Objective: Control
+A2-11-3,Minor Order,True,7938,7945,640,640,1,Won,Liberate,T1_direct,Automatons,Automatons,1,43,BARABOS,Minor Order | A2-11-3 Liberate Barabos is issued | Objective: Liberate
+A2-11-4,Major Order,True,7998,8088,645,652,8,Won,Control/Samples,T1_direct,Automatons,Automatons,1,45,MASTIA,Major Order | A2-11-4 Hold Mastia and get Automaton Samples and Illuminate Samples is issued | Objective: Control/Samples
+A2-11-5,Minor Order,True,8015,8036,646,648,3,Won,Eradicate,Unlinked,Illuminate,Illuminate,0,,,"Minor Order | A2-11-5 Kill 5,000,000 Voteless With Orbital Lasers is issued | Objective: Eradicate"
+A2-11-6,Major Order,True,8089,8186,652,659,8,Lost,Defend/Control,T1_direct,Terminids,Terminids,1,126,TURING,Major Order | A2-11-6 Defend 8 and Hold Turing is issued | Objective: Defend/Control
+A2-11-7,Major Order,True,8188,8256,659,665,7,Won,Conquest/Liberate,T1_direct,Illuminate,Illuminate,1,136,AFOYAY BAY,Major Order | A2-11-7 Liberate Afoyay Bay and Gain Ground is issued | Objective: Conquest/Liberate
+A2-12-1,Minor Order,True,8237,8249,664,665,2,Lost,Liberate,T1_direct,Terminids,Terminids,1,218,PHERKAD SECUNDUS,Minor Order | A2-12-1 Liberate Pherkad Secundus is issued | Objective: Liberate
+A2-12-2,Major Order,True,8268,8356,666,673,8,Lost,Liberate,Unlinked,Automatons,Automatons,0,,,Major Order | A2-12-2 Liberate 3 Magma Worlds is issued | Objective: Liberate
+A2-12-3,Major Order,True,8358,8453,673,680,8,Won,Control,T1_direct,Illuminate,Illuminate,1,136,AFOYAY BAY,Major Order | A2-12-3 Hold Afoyay Bay and 3 Magma Worlds is issued | Objective: Control
+A2-12-4,Major Order,True,8460,8625,680,693,14,Won,Conquest,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A2-12-4 Festival of Reckoning 2025 is issued | Objective: Conquest
+A2-12-5,Minor Order,True,8460,8486,680,682,3,Won,Eradicate,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Minor Order | A2-12-5 Kill Enemies on a Recon Campaign is issued | Objective: Eradicate
+A2-12-6,Minor Order,True,8512,8563,685,688,4,Won,Eradicate,T2_dispatch,All-Faction,Terminids;Automatons;Illuminate,3,79;93;198,HEETH;NEW STOCKHOLM;MARFARK,Minor Order | A2-12-6 Kill Enemies On A Recon Campaign 2 is issued | Objective: Eradicate
+A2-12-7,Minor Order,True,8577,8624,690,693,4,Lost,Eradicate,T2_dispatch,All-Faction,Terminids;Automatons;Illuminate,3,79;93;198,HEETH;NEW STOCKHOLM;MARFARK,Minor Order | A2-12-7 Kill Enemies On A Recon Campaign 3 is issued | Objective: Eradicate
+A3-1-1,Major Order,True,8648,8701,695,701,7,Lost,Extraction,T1_direct,Terminids,Terminids,1,259,OMICRON,Major Order | A3-1-1 Exfil From Omicron is issued | Objective: Extraction
+A3-1-2,Major Order,True,8704,8772,701,707,7,Won,Control,Unlinked,Automatons,Automatons,0,,,Major Order | A3-1-2 Defend Magma Worlds is issued | Objective: Control
+A3-1-3,Minor Order,True,8739,8754,704,705,2,Won,Liberate,T1_direct,Automatons,Automatons,1,117,VOG-SOJOTH,Minor Order | A3-1-3 Liberate Vog-Sojoth is issued | Objective: Liberate
+A3-1-4,Major Order,True,8773,8829,707,711,5,Won,Control,T2_dispatch,All-Faction,Terminids;Automatons;Illuminate,3,90;115;258,VALMOX;PENTA;ZAGON PRIME,Major Order | A3-1-4 Vote to Fire Star of Peace is issued | Objective: Control
+A3-1-5,Major Order,True,8866,8918,714,720,7,Won,Liberate/Control,T1_direct,Illuminate,Illuminate,2,56;90,MYRIUM;VALMOX,Major Order | A3-1-5 Secure Valmox and Myrium is issued | Objective: Liberate/Control
+A3-1-6,Minor Order,True,8877,8899,715,718,4,Won,Operation,T1_direct,Automatons,Automatons,1,162,CLASA,Minor Order | A3-1-6 Complete Operations On Clasa is issued | Objective: Operation
+A3-1-7,Major Order,True,8920,8989,720,726,7,Lost,Control,T1_direct,Multi-Faction,Automatons;Illuminate,4,89;135;162;250,MOG;ADHARA;CLASA;YED PRIOR,"Major Order | A3-1-7 Secure Clasa, Yed Prior, Adhara and Mog is issued | Objective: Control"
+A3-1-8,Minor Order,True,8949,8978,723,726,4,Lost,Control,T1_direct,Terminids,Terminids,1,211,NIVEL 43,Minor Order | A3-1-8 Defend Nivel 43 is issued | Objective: Control
+A3-2-1,Major Order,True,8996,9136,727,734,8,Won,Control,T2_dispatch,Automatons,Automatons,3,114;204;260,AURORA BAY;MERAK;CYBERSTAN,Major Order | A3-2-1 Operation Valid Pretext Phase One is issued | Objective: Control
+A3-2-2,Major Order,True,9098,9125,732,733,2,Lost,Exterminate,Unlinked,Automatons,Automatons,0,,,Major Order | A3-2-2 Automaton Hack is issued | Objective: Exterminate
+A3-2-3,Major Order,True,9136,9151,734,734,1,Won,Eradicate,T2_dispatch,Automatons,Automatons,1,260,CYBERSTAN,Major Order | A3-2-3 Operation Valid Pretext Phase Two is issued | Objective: Eradicate
+A3-2-4,Major Order,True,9155,9214,735,741,7,Lost,Operations,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A3-2-4 Operation Valid Pretext Phase Three is issued | Objective: Operations
+A3-2-5,Minor Order,True,9164,9170,736,736,1,Lost,Eradicate,T2_dispatch,Automatons,Automatons,1,260,CYBERSTAN,Minor Order | A3-2-5 Kill Terminid Heavies is issued | Objective: Eradicate
+A3-2-6,Minor Order,True,9173,9180,737,737,1,Won,Eradicate/Operation,Unlinked,Terminids,Terminids,0,,,Minor Order | A3-2-6 Kill Terminid Heavies And Complete Operations is issued | Objective: Eradicate/Operation
+A3-2-7,Minor Order,True,9195,9201,739,739,1,Won,Operation,T1_direct,Illuminate,Illuminate,1,57,KERTH SECUNDUS,Minor Order | A3-2-7 Complete Operations on Kerth Secundus is issued | Objective: Operation
+A3-2-8,Major Order,True,9224,9254,742,744,3,Lost,Liberate,T2_dispatch,Automatons,Automatons,1,260,CYBERSTAN,Major Order | A3-2-8 Operation Valid Pretext Phase Four is issued | Objective: Liberate
+A3-2-10,Minor Order,True,9334,9377,750,753,4,Won,Control,T1_direct,Terminids,Terminids,1,212,OSHAUNE,Minor Order | A3-2-10 Defend Oshaune is issued | Objective: Control
+A3-3-1,Major Order,True,9412,9488,756,763,8,Lost,Samples/Control,T2_dispatch,Illuminate,Illuminate,3,7;138;180,ZEA RUGOSIA;ALAIRT III;HERTHON SECUNDUS,Major Order | A3-3-1 Spacetime Disruptions is issued | Objective: Samples/Control
+A3-3-2,Minor Order,True,9424,9445,758,760,3,Won,Liberate,T1_direct,Terminids,Terminids,1,130,ACHERNAR SECUNDUS,Minor Order | A3-3-2 Liberate Achernar Secundus is issued | Objective: Liberate
+A3-3-3,Major Order,True,9492,9538,763,768,6,Lost,Liberate/Eradicate,T2_dispatch,Automatons,Automatons,2,156;158,CHARBAL-VII;CHOEPESSA IV,Major Order | A3-3-3 Kill Cyborgs and Liberate 2 Worlds is issued | Objective: Liberate/Eradicate
+A3-3-4,Major Order,True,9548,9620,769,776,8,Won,Kill/Operations/Hold,T1_direct,Illuminate,Illuminate,1,226,RIRGA BAY,"Major Order | A3-3-4 Kill Illuminate, Complete Operations against Illuminate and Hold Rirga Bay is issued | Objective: Kill/Operations/Hold"
+A3-3-5,Minor Order,True,9589,9607,773,774,2,Won,Defend,T1_direct,Automatons,Automatons,1,251,ZEFIA,Minor Order | A3-3-5 Defend Zefia is issued | Objective: Defend
+A3-3-6,Major Order,True,9629,9692,776,783,8,Won,Hold/Liberate,T1_direct,Illuminate,Illuminate,2,183;226,HORT;RIRGA BAY,Major Order | A3-3-6 Hold Rirga Bay and Liberate Hort is issued | Objective: Hold/Liberate
+A3-3-7,Minor Order,True,9658,9666,779,780,2,Won,Liberate,T1_direct,Terminids,Terminids,1,82,URSICA XI,Minor Order | A3-3-7 Liberate Ursica XI is issued | Objective: Liberate
+A3-4-1,Major Order,True,9706,9768,784,789,6,Won,Defend/Kill,Unlinked,Terminids,Terminids,0,,,Major Order | A3-4-1 Defend 6 and Kill Terminids is issued | Objective: Defend/Kill
+A3-4-2,Minor Order,True,9726,9750,786,788,3,Won,Extraction,T1_direct,Illuminate,Illuminate,1,181,HESOE PRIME,Minor Order | A3-4-2 Exfil from Hesoe Prime is issued | Objective: Extraction
+A3-4-3,Major Order,True,9778,9820,790,797,8,Lost,Exfil/Hold,T1_direct,Automatons,Automatons,3,158;198;244,CHOEPESSA IV;MARFARK;VARYLIA 5,"Major Order | A3-4-3 Exfil from Marfark, Hold Varylia 5 and Choepessa IV is issued | Objective: Exfil/Hold"
+A3-4-4,Minor Order,True,9795,9807,793,795,3,Won,Samples,T1_direct,Terminids,Terminids,1,259,OMICRON,Minor Order | A3-4-4 Collect Common Samples from Omicron is issued | Objective: Samples
+A3-4-5,Major Order,True,9830,9889,798,803,6,Won,Defend,Unlinked,Illuminate,Illuminate,0,,,Major Order | A3-4-5 Defend 5 from Illuminate is issued | Objective: Defend
+A3-4-6,Major Order,True,9900,9947,804,810,7,Won,Defend,T2_dispatch,Automatons,Automatons,3,66;117;156,CURIA;VOG-SOJOTH;CHARBAL-VII,Major Order | A3-4-6 Defend from the Cyborgs is issued| Objective: Defend
+A3-4-7,Major Order,True,9916,9922,806,806,1,Won,Exterminate,T2_dispatch,Terminids,Terminids,1,126,TURING,Major Order | A3-4-7 Cull Bile Titans is issued| Objective: Exterminate
+A3-4-8,Major Order,True,9954,10001,811,817,7,Won,Liberate,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A3-4-8 Liberate Vacation Worlds is issued| Objective: Liberate
+A3-5-1,Major Order,True,10021,10095,818,824,7,Won,Defend,T2_dispatch,Illuminate,Illuminate,1,94,OASIS,Major Order | A3-5-1 Defend Vacation Worlds is issued | Objective: Defend
+A3-5-2,Major Order,True,10030,10044,819,820,2,Won,Eradicate,T2_dispatch,Illuminate,Illuminate,1,186,KEID,Major Order | A3-5-2 Eradicate Illuminate Appropriators is issued | Objective: Eradicate
+A3-5-3,Major Order,True,10054,10092,821,824,4,Lost,Samples/Eradicate,Unlinked,Automatons,Automatons,0,,,Major Order | A3-5-3 Collect Automaton Samples and Eradicate Cyborg Radicals is issued | Objective: Samples/Eradicate
+A3-5-4,Major Order,True,10115,10176,826,831,6,Won,Liberation,T1_direct,Automatons,Automatons,1,201,MEISSA,Major Order | A3-5-4 Liberate Meissa is issued | Objective: Liberation
+A3-5-5,Minor Order,True,10150,10176,829,831,3,Won,Kill,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Minor Order | A3-5-5 Kill enemies with the One True Flag is issued | Objective: Kill
+A3-5-6,Major Order,True,10200,10304,833,843,11,Won,Liberation,T2_dispatch,Illuminate,Illuminate,1,0,SUPER EARTH,Major Order | A3-5-6 Liberate Illuminate-controlled planets is issued | Objective: Liberation
+A3-5-7,Minor Order,True,10222,10262,835,838,4,Won,Defend/Liberate,T1_direct,Terminids,Terminids,3,79;124;168,HEETH;BORE ROCK;ERATA PRIME,Minor Order | A3-5-7 Defend Erata Prime and Liberate Heeth and Bore Rock is issued | Objective: Defend/Liberate
+A3-6-1,Major Order,True,10327,10404,845,852,8,Won,Hold,T1_direct,Automatons,Automatons,2,261;262,Fury;K,Major Order | A3-6-1 Hold K and Fury is issued | Objective: Hold
+A3-6-2,Major Order,True,10415,10487,853,859,7,Lost,Operations,T1_direct,Terminids,Terminids,1,259,OMICRON,Major Order | A3-6-2 Complete operations on Omicron is issued | Objective: Operations
+A3-6-3,Minor Order,True,10434,10474,854,857,4,Won,Hold,T1_direct,Terminids,Terminids,1,78,CRIMSICA,Minor Order | A3-6-3 Hold Crimsica is issued | Objective: Hold
+A3-6-4,Minor Order,True,10440,10444,854,854,1,Won,Kill,T2_dispatch,Terminids,Terminids,1,78,CRIMSICA,Minor Order | A3-6-4 Kill Dragonroaches is issued | Objective: Kill
+A3-6-5,Major Order,True,10496,10538,860,864,5,Lost,Liberation,T2_dispatch,Illuminate,Illuminate,2,272;273,Basquine VIII;Sangis,Major Order | A3-6-5 Census Thunder - Containment is issued | Objective: Liberation
+A3-6-6,Major Order,True,10539,10576,864,867,4,Won,Liberate/Samples,T2_dispatch,Multi-Faction,Automatons;Illuminate,2,70;140,BLISTICA;ALARAPH,Major Order | A3-6-6 Census Thunder - Material Acquisition is issued| Objective: Liberate/Samples
+A3-6-7,Major Order,True,10583,10629,868,873,6,Won,Liberate/Exterminate,T2_dispatch,Illuminate,Illuminate,1,140,ALARAPH,Major Order | A3-6-7 Census Thunder - Repatriation is issued | Objective: Liberate/Exterminate
+A3-6-8,Major Order,True,10637,10686,874,878,5,Won,Defend,Unlinked,Terminids,Terminids,0,,,Major Order | A3-6-8 Celestial Fence-Deployment is issued| Objective: Defend
+A3-7-1,Major Order,True,10693,10730,879,883,5,Lost,Hold,T2_dispatch,All-Faction,Terminids;Automatons;Illuminate,4,95;113;266;269,GENESIS PRIME;AESIR PASS;Mox;Brilliance,Major Order | A3-7-1 Celestial Fence-Procurement  is issued | Objective: Hold
+A3-7-2,Major Order,True,10740,10786,883,887,5,Won,Hold,T2_dispatch,Terminids,Terminids,2,76;168,TERREK;ERATA PRIME,Major Order | A3-7-2 Celestial Fence-Containment is issued | Objective: Hold
+A3-7-3,Major Order,True,10797,10836,887,891,5,Won,Hold,T2_dispatch,Automatons,Automatons,2,198;244,MARFARK;VARYLIA 5,Major Order | A3-7-3 LIGHTNING INTERCEPT-RAPID RESPONSE  is issued| Objective: Hold
+A3-7-4,Major Order,True,10808,10826,889,891,3,Lost,Liberate,T2_dispatch,Automatons,Automatons,2,159;198,CHOOHE;MARFARK,Major Order | A3-7-4 LIGHTNING INTERCEPT-RAPID RESPONSE Suborder is issued| Objective: Liberate
+A3-7-5,Major Order,True,10855,10887,893,896,4,Won,Hold,T2_dispatch,Automatons,Automatons,2,247;250,WEZEN;YED PRIOR,Major Order | A3-7-5 LIGHTNING INTERCEPT-TRIANGULATION  is issued | Objective: Hold
+A3-7-6,Major Order,True,10890,10944,896,900,5,Won,Liberate,T2_dispatch,Automatons,Automatons,3,158;247;249,CHOEPESSA IV;WEZEN;X-45,Major Order | A3-7-6 LIGHTNING INTERCEPT-FORCEFUL DECOMMISSION is issued | Objective: Liberate
+A3-7-7,Major Order,True,10890,10902,896,897,2,Won,Operations,T2_dispatch,Automatons,Automatons,3,158;247;249,CHOEPESSA IV;WEZEN;X-45,Major Order | A3-7-7 LIGHTNING INTERCEPT-Disrupt Automaton Resource Extraction  is issued | Objective: Operations
+A3-7-8,Strategic Opportunity,True,10905,10931,897,899,3,Lost,Eliminate,T2_dispatch,Automatons,Automatons,2,157;158,CHARON PRIME;CHOEPESSA IV,Major Order | A3-7-8 Strategic Opportunity - Reconstruct Orbital Superweapon Intel is issued| Objective: Eliminate
+A3-7-9,Major Order,True,10955,11018,902,907,6,Won,Hold,T2_dispatch,Terminids,Terminids,3,126;131;270,TURING;ACHIRD III;Fronteria,Major Order | A3-7-9 Permanent Enclosure - Walk Extension is issued | Objective: Hold
+A3-8-1,Major Order,True,11025,11053,908,911,4,Won,Liberate,T2_dispatch,Automatons,Automatons,1,201,MEISSA,Major Order | A3-8-1 Permanent Enclosure -TRUTH ENFORCEMENT is issued| Objective: Liberate
+A3-8-2,Major Order,True,11036,11048,909,911,3,Lost,Liberate,T1_direct,Terminids,Terminids,1,168,ERATA PRIME,Major Order | A3-8-2 Strategic Threat - Secure Erata Prime is issued| Objective: Liberate
+A3-8-4,Strategic Opportunity,True,11036,11079,909,914,6,Won,Operations,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A3-8-4 Strategic Opportunity - Liberate materials for Warp Relay Station is issued| Objective: Operations
+A3-8-3,Major Order,True,11067,11100,912,915,4,Won,Hold,T2_dispatch,Terminids,Terminids,4,128;130;175;218,DARIUS II;ACHERNAR SECUNDUS;GRAND ERRANT;PHERKAD SECUNDUS,Major Order | A3-8-3 Permanent Enclosure -FINAL CORDON is issued| Objective: Hold
+A3-8-5,Major Order,True,11123,11141,917,918,2,Won,Hold and Operations,T1_direct,Multi-Faction,Terminids;Illuminate,2,226;259,RIRGA BAY;OMICRON,Major Order | A3-8-5 Major Order - Defend Rirga Bay and complete operations on Omicron is issued | Objective: Hold and Operations
+A3-8-6,Major Order,True,11149,11196,919,922,4,Won,"Operations, Samples, Eliminate",T2_dispatch,Illuminate,Illuminate,2,228;276,SENGE 23;VOID SOURCE PLANET,"Major Order | A3-8-6 Major Order - VOID PIERCER ADVANCEMENT is issued | Objective: Operations, Samples, Eliminate"
+A3-8-7,Major Order,True,11204,11305,923,928,6,Won,Liberate,T2_dispatch,Illuminate,Illuminate,1,227,SEASSE,Major Order | A3-8-7 Major Order - VOID PIERCER DISSOLUTION is issued| Objective: Liberate
+A3-8-8,Major Order,True,11254,11266,926,926,1,Won,"Eliminate, Samples, Operations",T2_dispatch,Illuminate,Illuminate,2,184;227,HYDROBIUS;SEASSE,"Major Order | A3-8-8 Permanent Enclosure -STRATEGIC OPPORTUNITY is issued | Objective: Eliminate, Samples, Operations"
+A3-8-9,Major Order,True,11352,11422,930,936,7,Won,Liberate,T2_dispatch,Terminids,Terminids,4,171;172;268;269,GACRUX;GAR HAREN;Luxuriant;Brilliance,Major Order | A3-8-9 Major Order - COUNTERDISSIDENT HAMMER DISSIDENT MANHUNT is issued| Objective: Liberate
+A3-9-1,Major Order,True,11436,11456,937,939,3,Won,Eliminate,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A3-9-1 Counterdissident Hammer -CITIZEN ARREST is issued | Objective: Eliminate
+A3-9-2,Major Order,True,11467,11497,940,942,3,Won,Liberate,T2_dispatch,Terminids,Terminids,2,124;211,BORE ROCK;NIVEL 43,Major Order | A3-9-2  Counterdissident Hammer-BARRIER ENHANCEMENT is issued | Objective: Liberate
+A3-9-3,Major Order,True,11519,11595,944,949,6,Lost,Liberate,T2_dispatch,Automatons,Automatons,2,156;253,CHARBAL-VII;ZZANIAH PRIME,Major Order | A3-9-3 BLAZING ELECTORATE-PREEMPTIVE CYBERDEFENCE is issued | Objective: Liberate
+A3-9-4,Major Order,True,11606,11629,950,951,2,Won,Eliminate,Unlinked,Automatons,Automatons,0,,,Major Order | A3-9-4 BLAZING ELECTORATE-IMPOSTER MITIGATION is issued | Objective: Eliminate
+A3-9-5,Major Order,True,11648,11693,953,957,5,Won,Eliminate,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A3-9-5 BLAZING ELECTORATE-ELECTION RE-FORTIFICATION is issued | Objective: Eliminate
+A3-9-6,Major Order,True,11706,11749,958,962,5,Won,Liberate,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A3-9-6 ARMORED EAGLE-Secure Territory is issued | Objective: Liberate
+A3-9-7,Major Order,True,11758,11772,963,967,5,Lost,Eliminate,Unlinked,Multi-Faction,Terminids;Automatons,0,,,Major Order | A3-9-7 ARMORED EAGLE-Resource Acquisition is issued | Objective: Eliminate
+A3-10-1,Major Order,True,11783,11794,968,969,2,Won,Defend,T2_dispatch,Multi-Faction,Terminids;Automatons,2,173;245,GATRIA;WASAT,Major Order | A3-10-1 ARMORED EAGLE-Patriotic Invigoration is issued | Objective: Defend
+A3-10-2,Major Order,True,11811,11826,972,973,2,Won,"Liberate, Eliminate",T2_dispatch,Illuminate,Illuminate,1,228,SENGE 23,"Major Order | A3-10-2 EPIC PURGE-CHEMICAL PEACEKEEPING is issued | Objective: Liberate, Eliminate"
+A3-10-3,Major Order,True,11831,11924,974,979,6,Won,"Hold, Eliminate",T2_dispatch,Illuminate,Illuminate,1,228,SENGE 23,"Major Order | A3-10-3 EPIC PURGE-BIO-SAMPLE CULLING is issued | Objective: Hold, Eliminate"
+A3-10-4,Major Order,True,11855,11896,975,977,3,Lost,Hold,T1_direct,Automatons,Automatons,2,198;203,MARFARK;MENKENT,Major Order | A3-10-4 STRATEGIC DIRECTIVE-HOLD MENKENT AND MARFARK is issued | Objective: Hold
+A3-10-5,Major Order,True,11941,11980,980,985,6,Won,Hold/Eliminate,T2_dispatch,Illuminate,Illuminate,1,228,SENGE 23,Major Order | A3-10-5 EPIC PURGE-RESTITUTION HARVEST is issued | Objective: Hold/Eliminate
+A3-10-6,Major Order,True,12007,12044,986,990,5,Lost,Liberate,T2_dispatch,All-Faction,Terminids;Automatons;Illuminate,4,7;75;196;261,ZEA RUGOSIA;ESKER;MALEVELON CREEK;Fury,Major Order | A3-10-6 MEMORIAM ETERNAL-HONOR THE FALLEN is issued | Objective: Liberate
+A3-10-7,Major Order,True,12046,12105,990,995,6,Lost,Eradicate,T2_dispatch,Automatons,Automatons,1,196,MALEVELON CREEK,Major Order | A3-10-7 MEMORIAM ETERNAL-MAJOR ORDER is issued | Objective: Eradicate
+A3-10-8,Strategic Opportunity,True,12088,12094,994,994,1,Won,Liberate,T1_direct,Terminids,Terminids,1,211,NIVEL 43,Major Order | A3-10-8 Strategic Opportunity - Liberate Nivel 43 is issued | Objective: Liberate
+A3-10-9,Major Order,True,12119,12167,996,999,4,Lost,Eradicate,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A3-10-9 MEMORIAM ETERNAL-INTERROGATION ENHANCEMENT is issued | Objective: Eradicate
+A3-11-1,Major Order,True,12188,12268,1000,1005,6,Won,Eliminate,Unlinked,Terminids,Terminids,0,,,Major Order | A3-11-1 SERENE GUARDIAN-ASSURANCE is issued | Objective: Eliminate
+A3-11-2,Major Order,True,12215,12266,1001,1005,5,Won,HOLD,T2_dispatch,Terminids,Terminids,4,78;128;130;270,CRIMSICA;DARIUS II;ACHERNAR SECUNDUS;Fronteria,Major Order | A3-11-2 STRATEGIC DIRECTIVE HOLD PLANETS is issued | Objective: HOLD
+A3-11-3,Major Order,True,12285,12333,1006,1009,4,Won,Defend,Unlinked,Terminids,Terminids,0,,,Major Order | A3-11-3 SERENE GUARDIAN-CONTAINMENT is issued | Objective: Defend
+A3-11-4,Major Order,True,12341,12370,1010,1013,4,Lost,Hold,T2_dispatch,Terminids,Terminids,3,129;171;215,ACAMAR IV;GACRUX;PARTION,Major Order | A3-11-4 SERENE GUARDIAN-BRIEFING is issued | Objective: Hold
+A3-11-5,Major Order,True,12382,12411,1014,1018,5,Won,Hold,T2_dispatch,Illuminate,Illuminate,1,7,ZEA RUGOSIA,Major Order | A3-11-5 MENTAL FORTITUDE-MENTAL CLARITY is issued | Objective: Hold
+A3-11-6,Major Order,True,12416,12469,1018,1022,5,Won,Eliminate,Unlinked,All-Faction,Terminids;Automatons;Illuminate,0,,,Major Order | A3-11-6 MENTAL FORTITUDE-FIELD SALVAGE is issued | Objective: Eliminate
+A3-11-7,Major Order,True,12480,12532,1023,1027,5,Lost,Defend Zea Rugosia; liberate Herthon Secundus and Heze Bay,T1_direct,Illuminate,Illuminate,3,7;180;182,ZEA RUGOSIA;HERTHON SECUNDUS;HEZE BAY,Major Order | A3-11-7 MENTAL FORTITUDE-BATTLE STAGING is issued | Objective: Defend Zea Rugosia; liberate Herthon Secundus and Heze Bay
+A3-11-8,Major Order,True,12534,12572,1027,1031,5,Lost,Liberate Alamak VII and Alairt III,T1_direct,Illuminate,Illuminate,2,138;139,ALAIRT III;ALAMAK VII,Major Order | A3-11-8 MENTAL FORTITUDE-PLANETFALL is issued | Objective: Liberate Alamak VII and Alairt III
+A3-12-1,Major Order,True,12574,12621,1031,1033,3,Won,"Kill 112,500,000 Voteless and 10,000,000 Fleshmobs",T2_dispatch,Illuminate,Illuminate,2,138;139,ALAIRT III;ALAMAK VII,"Major Order | A3-12-1 MENTAL FORTITUDE-RETURN SIGNAL is issued | Objective: Kill 112,500,000 Voteless and 10,000,000 Fleshmobs"
+A3-12-2,Major Order,True,12650,12679,1035,1037,3,Won,Defend,T2_dispatch,Automatons,Automatons,3,110;112;198,BEKVAM III;VERNEN WELLS;MARFARK,Major Order | A3-12-2 RESOLUTE SHIELD-STEEL SIEGE is issued | Objective: Defend
+A3-12-3,Major Order,True,12685,12697,1037,1037,1,Active/Unresolved,ADDME,T2_dispatch,Automatons,Automatons,4,42;67;111;112,EMERIA;TARSH;DUMA TYR;VERNEN WELLS,Major Order | A3-12-3 RESOLUTE SHIELD-ACQUISITION DENIAL is issued | Objective: ADDME

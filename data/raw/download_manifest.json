@@ -1,0 +1,61 @@
+﻿{
+    "downloaded_at_utc":  "2026-12-16T19:48:39Z",
+    "files":  [
+                  {
+                      "filename":  "allplanet.json",
+                      "source":  "CrosswaveOmega/helldiversplanettable",
+                      "url":  "https://raw.githubusercontent.com/CrosswaveOmega/helldiversplanettable/master/allplanet.json",
+                      "size_bytes":  360043,
+                      "sha256":  "520571340F3EA4E1B5089F3DCB7D8558B823F16EB14F35930E3BBBC8AC8D1C85"
+                  },
+                  {
+                      "filename":  "event_types.json",
+                      "source":  "CrosswaveOmega/helldiversplanettable",
+                      "url":  "https://raw.githubusercontent.com/CrosswaveOmega/helldiversplanettable/master/event_types.json",
+                      "size_bytes":  10118,
+                      "sha256":  "C59909945FBB0748A3D9A08A5C975FE3C173EAEAAA957D25D4698D58063FCD04"
+                  },
+                  {
+                      "filename":  "myeffects.json",
+                      "source":  "CrosswaveOmega/helldiversplanettable",
+                      "url":  "https://raw.githubusercontent.com/CrosswaveOmega/helldiversplanettable/master/myeffects.json",
+                      "size_bytes":  18699,
+                      "sha256":  "70491E11E90AC02DDA322229A90B5BADC4C370BA15C6AAD01826656657187E5F"
+                  },
+                  {
+                      "filename":  "gstates.json",
+                      "source":  "CrosswaveOmega/helldiversplanettable",
+                      "url":  "https://raw.githubusercontent.com/CrosswaveOmega/helldiversplanettable/master/src/data/gstates.json",
+                      "size_bytes":  1171716,
+                      "sha256":  "B1706081A0823D8790AF35C0FC7A4B8663430DB05030E46786D582B9F69FE5DF"
+                  },
+                  {
+                      "filename":  "historydata.json",
+                      "source":  "CrosswaveOmega/helldiversplanettable",
+                      "url":  "https://raw.githubusercontent.com/CrosswaveOmega/helldiversplanettable/master/src/data/historydata.json",
+                      "size_bytes":  6157572,
+                      "sha256":  "C9B5CC9238B3F44F309CC3A8407A1DF14EF5CDE26D61A76610AC1A99C012FC32"
+                  },
+                  {
+                      "filename":  "trackout.json",
+                      "source":  "CrosswaveOmega/helldiversplanettable",
+                      "url":  "https://raw.githubusercontent.com/CrosswaveOmega/helldiversplanettable/master/src/data/trackout.json",
+                      "size_bytes":  5955224,
+                      "sha256":  "3F4E84D2010F32A09EE8BD44F3577A7AEA6D7DE66329BC3EA731B7A97C9B22D2"
+                  },
+                  {
+                      "filename":  "resort.json",
+                      "source":  "CrosswaveOmega/helldiversplanettable",
+                      "url":  "https://raw.githubusercontent.com/CrosswaveOmega/helldiversplanettable/master/src/data/resort.json",
+                      "size_bytes":  23272218,
+                      "sha256":  "8B09FEC6E117A07CB770C43663D7F493594C1A5F13F47E308C1E39F9F6DDDF12"
+                  },
+                  {
+                      "filename":  "planets_api_v1.json",
+                      "source":  "api.helldivers2.dev",
+                      "url":  "https://api.helldivers2.dev/api/v1/planets",
+                      "size_bytes":  294593,
+                      "sha256":  "2C2BC0F321CC4CEA5909B531FF5DF1BCD65A5ED6F394B3DDD10E8A9AFCBCB2AC"
+                  }
+              ]
+}

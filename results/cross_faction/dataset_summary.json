@@ -1,0 +1,124 @@
+{
+  "analysis_window": {
+    "start_day": 496,
+    "start_date_utc": "2025-06-17",
+    "end_day": 1037,
+    "end_date_utc": "2026-12-10",
+    "n_days": 542
+  },
+  "n_total_catalog_nodes": 278,
+  "n_connected_api_nodes": 210,
+  "n_connected_window_nodes": 211,
+  "n_window_union_edges": 357,
+  "faction_node_counts_all": {
+    "Illuminate": 102,
+    "Automatons": 79,
+    "Terminids": 69,
+    "Core/SuperEarth": 1,
+    "Core/Unassigned": 27
+  },
+  "assignment_source_counts": {
+    "current_api_component": 210,
+    "galactic_center": 1,
+    "historical_combat_owner": 22,
+    "sector_majority": 18,
+    "unassigned_inner": 27
+  },
+  "window_edge_intervals_within_faction": 357,
+  "window_edge_intervals_cross_faction": 0,
+  "window_events_total": 138,
+  "window_faction_event_assignments_total": 182,
+  "window_events_by_class": {
+    "Major Order": 104,
+    "Minor Order": 31,
+    "Strategic Opportunity": 3
+  },
+  "window_events_by_tier": {
+    "T2_dispatch": 58,
+    "Unlinked": 35,
+    "T1_direct": 45
+  },
+  "window_events_by_faction": {
+    "Illuminate": 33,
+    "Automatons": 41,
+    "All-Faction": 19,
+    "Terminids": 39,
+    "Multi-Faction": 6
+  },
+  "window_events_inclusive_by_faction": {
+    "Terminids": 61,
+    "Automatons": 65,
+    "Illuminate": 56
+  },
+  "unique_narrative_nodes_t12_by_faction": {
+    "Terminids": 28,
+    "Automatons": 36,
+    "Illuminate": 28,
+    "Core/SuperEarth": 1,
+    "Core/Unassigned": 0
+  },
+  "recovered_dispatch_closes": [
+    {
+      "code": "A3-8-6",
+      "outcome": "Won",
+      "start_day": 919,
+      "end_day": 922
+    },
+    {
+      "code": "A3-10-7",
+      "outcome": "Lost",
+      "start_day": 990,
+      "end_day": 995
+    }
+  ],
+  "table1": [
+    {
+      "label": "Full Network",
+      "n_nodes": 210,
+      "n_edges": 336,
+      "density": 0.01531,
+      "mean_k": 3.2,
+      "max_k": 6,
+      "clustering": 0.131,
+      "er_clustering_mean": 0.0134,
+      "rewired_clustering_mean": 0.0102,
+      "assortativity": 0.1403
+    },
+    {
+      "label": "Terminids",
+      "n_nodes": 65,
+      "n_edges": 106,
+      "density": 0.05096,
+      "mean_k": 3.262,
+      "max_k": 5,
+      "clustering": 0.1482,
+      "er_clustering_mean": 0.0425,
+      "rewired_clustering_mean": 0.032,
+      "assortativity": 0.2285
+    },
+    {
+      "label": "Automatons",
+      "n_nodes": 71,
+      "n_edges": 116,
+      "density": 0.04668,
+      "mean_k": 3.268,
+      "max_k": 6,
+      "clustering": 0.1962,
+      "er_clustering_mean": 0.0378,
+      "rewired_clustering_mean": 0.0272,
+      "assortativity": 0.0241
+    },
+    {
+      "label": "Illuminate",
+      "n_nodes": 74,
+      "n_edges": 114,
+      "density": 0.04221,
+      "mean_k": 3.081,
+      "max_k": 5,
+      "clustering": 0.0532,
+      "er_clustering_mean": 0.0319,
+      "rewired_clustering_mean": 0.0222,
+      "assortativity": 0.1223
+    }
+  ]
+}

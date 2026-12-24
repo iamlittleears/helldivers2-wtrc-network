@@ -1,0 +1,5 @@
+label,n_nodes,n_edges,density,mean_k,max_k,clustering,er_clustering_mean,rewired_clustering_mean,assortativity
+Full Network,210,336,0.01531,3.2,6,0.131,0.0134,0.0102,0.1403
+Terminids,65,106,0.05096,3.262,5,0.1482,0.0425,0.032,0.2285
+Automatons,71,116,0.04668,3.268,6,0.1962,0.0378,0.0272,0.0241
+Illuminate,74,114,0.04221,3.081,5,0.0532,0.0319,0.0222,0.1223
