@@ -95,10 +95,6 @@ def load_wtrc_timeseries():
 def make_fig1(nodes: dict, edges_api: list[tuple[int, int]]) -> None:
     fig, ax = plt.subplots(figsize=(10.2, 9.0), dpi=300)
 
-    theta = np.linspace(0, 2 * np.pi, 300)
-    for r in (0.33, 0.66, 1.0):
-        ax.plot(r * np.cos(theta), r * np.sin(theta), color="#E2E8F0", lw=0.9, ls="--", zorder=0)
-
     for u, v in edges_api:
         nu, nv = nodes[u], nodes[v]
         if np.isnan(nu["pos_x"]) or np.isnan(nv["pos_x"]):
